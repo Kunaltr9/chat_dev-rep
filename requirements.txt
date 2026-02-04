@@ -1,0 +1,17 @@
+langchain-groq
+gradio
+plotly
+pandas
+numpy==2.4.0
+python-dotenv
+mysql-connector-python
+langchain-community
+langchain-chroma
+chromadb
+sentence-transformers
+requests
+fastmcp
+uvicorn
+flask
+flask-cors
+pymysql

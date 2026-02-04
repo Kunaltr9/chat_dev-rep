@@ -1,0 +1,1201 @@
+﻿SeqNo,Department,User Name,User ID,Computer name,PC Unique no,Local IP,Remote IP,state,Contents,O/S,Version No,Date
+300000,IT,user0,user0,LAPTOP-00,B98-3286:user0,10.20.167.232,52.101.99.244,Program closed,,Windows,10.3.0.0,01-08-2026 09:00
+300001,OPS,user1,user1,LAPTOP-01,B98-7165:user1,127.0.0.1,52.42.230.183,Program start,,Windows,10.3.0.0,01-08-2026 09:02
+300002,OPS,user2,user2,LAPTOP-02,B92-1070:user2,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 09:04
+300003,HR,user3,user3,LAPTOP-03,B97-1616:user3,127.0.0.1,52.132.26.152,User logon,,Windows,10.4.1.2,01-08-2026 09:06
+300004,FIN,user4,user4,LAPTOP-04,B91-2202:user4,10.20.166.169,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 09:08
+300005,FIN,user5,user5,LAPTOP-05,B95-7661:user5,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 09:10
+300006,ENG,user6,user6,LAPTOP-06,B97-4037:user6,127.0.0.1,52.93.213.27,Program start,,Windows,10.4.1.2,01-08-2026 09:12
+300007,OPS,user7,user7,LAPTOP-07,B92-3621:user7,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:14
+300008,IT,user8,user8,LAPTOP-08,B94-4157:user8,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:16
+300009,WORKGROUP,user9,user9,LAPTOP-09,B93-4770:user9,127.0.0.1,52.171.248.220,Program closed,,Windows,10.4.1.2,01-08-2026 09:18
+300010,HR,user10,user10,LAPTOP-10,B96-9585:user10,10.20.161.206,52.72.196.246,Program start,,Windows,10.3.0.0,01-08-2026 09:20
+300011,FIN,user11,user11,LAPTOP-11,B96-5294:user11,10.20.168.82,52.105.165.225,Program start,,Windows,10.3.0.0,01-08-2026 09:22
+300012,HR,user12,user12,LAPTOP-12,B96-9190:user12,10.20.163.232,52.59.186.119,Program closed,,Windows,10.3.0.0,01-08-2026 09:24
+300013,OPS,user13,user13,LAPTOP-13,B99-3982:user13,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:26
+300014,OPS,user14,user14,LAPTOP-14,B97-5438:user14,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 09:28
+300015,WORKGROUP,user15,user15,LAPTOP-15,B92-2383:user15,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 09:30
+300016,HR,user16,user16,LAPTOP-16,B97-3153:user16,10.20.169.203,,Program start,,Windows,10.4.1.2,01-08-2026 09:32
+300017,OPS,user17,user17,LAPTOP-17,B91-8365:user17,10.20.164.206,52.130.18.204,Program closed,,Windows,10.4.1.2,01-08-2026 09:34
+300018,IT,user18,user18,LAPTOP-18,B95-4964:user18,10.20.166.31,52.50.157.67,Program closed,,Windows,10.3.0.0,01-08-2026 09:36
+300019,WORKGROUP,user19,user19,LAPTOP-19,B91-2803:user19,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:38
+300020,HR,user20,user20,LAPTOP-20,B99-2428:user20,127.0.0.1,52.80.17.17,Program closed,,Windows,10.3.0.0,01-08-2026 09:40
+300021,IT,user21,user21,LAPTOP-21,B99-6022:user21,10.20.166.42,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 09:42
+300022,FIN,user22,user22,LAPTOP-22,B98-1786:user22,127.0.0.1,52.47.212.253,Program closed,,Windows,10.4.1.2,01-08-2026 09:44
+300023,OPS,user23,user23,LAPTOP-23,B98-5720:user23,10.20.168.31,,Program start,,Windows,10.3.0.0,01-08-2026 09:46
+300024,IT,user24,user24,LAPTOP-24,B94-8161:user24,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:48
+300025,ENG,user25,user25,LAPTOP-25,B98-8649:user25,127.0.0.1,52.157.27.217,Program closed,,Windows,10.4.1.2,01-08-2026 09:50
+300026,IT,user26,user26,LAPTOP-26,B98-1557:user26,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 09:52
+300027,WORKGROUP,user27,user27,LAPTOP-27,B95-8822:user27,10.20.165.217,,Program start,,Windows,10.4.1.2,01-08-2026 09:54
+300028,HR,user28,user28,LAPTOP-28,B95-5441:user28,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 09:56
+300029,WORKGROUP,user29,user29,LAPTOP-29,B96-9243:user29,10.20.167.132,,Program start,,Windows,10.4.1.2,01-08-2026 09:58
+300030,ENG,user0,user0,LAPTOP-30,B92-7316:user0,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 10:00
+300031,ENG,user1,user1,LAPTOP-31,B99-6448:user1,10.20.167.158,,Program start,,Windows,10.4.1.2,01-08-2026 10:02
+300032,FIN,user2,user2,LAPTOP-32,B94-9096:user2,10.20.161.153,52.154.2.183,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 10:04
+300033,WORKGROUP,user3,user3,LAPTOP-33,B91-5843:user3,127.0.0.1,52.132.15.74,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 10:06
+300034,FIN,user4,user4,LAPTOP-34,B99-5728:user4,127.0.0.1,52.81.147.76,Program closed,,Windows,10.4.1.2,01-08-2026 10:08
+300035,ENG,user5,user5,LAPTOP-35,B99-9824:user5,10.20.168.52,,Program closed,,Windows,10.3.0.0,01-08-2026 10:10
+300036,HR,user6,user6,LAPTOP-36,B93-9880:user6,10.20.162.234,,Program closed,,Windows,10.4.1.2,01-08-2026 10:12
+300037,IT,user7,user7,LAPTOP-37,B91-2859:user7,10.20.169.57,,Program closed,,Windows,10.4.1.2,01-08-2026 10:14
+300038,ENG,user8,user8,LAPTOP-38,B98-7095:user8,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 10:16
+300039,OPS,user9,user9,LAPTOP-39,B96-4734:user9,10.20.163.174,52.115.37.25,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 10:18
+300040,OPS,user10,user10,LAPTOP-00,B91-4219:user10,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 10:20
+300041,OPS,user11,user11,LAPTOP-01,B93-1018:user11,10.20.169.208,,Program start,,Windows,10.3.0.0,01-08-2026 10:22
+300042,HR,user12,user12,LAPTOP-02,B99-8444:user12,10.20.168.63,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 10:24
+300043,WORKGROUP,user13,user13,LAPTOP-03,B96-8413:user13,10.20.169.99,,User logon,,Windows,10.3.0.0,01-08-2026 10:26
+300044,OPS,user14,user14,LAPTOP-04,B96-5289:user14,10.20.166.108,52.194.187.114,Program closed,,Windows,10.4.1.2,01-08-2026 10:28
+300045,WORKGROUP,user15,user15,LAPTOP-05,B99-6763:user15,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 10:30
+300046,FIN,user16,user16,LAPTOP-06,B91-8931:user16,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 10:32
+300047,FIN,user17,user17,LAPTOP-07,B99-5872:user17,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 10:34
+300048,IT,user18,user18,LAPTOP-08,B93-7687:user18,10.20.169.172,52.66.12.52,Program closed,,Windows,10.4.1.2,01-08-2026 10:36
+300049,ENG,user19,user19,LAPTOP-09,B96-7664:user19,10.20.164.37,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 10:38
+300050,IT,user20,user20,LAPTOP-10,B94-7542:user20,10.20.161.15,,Program closed,,Windows,10.4.1.2,01-08-2026 10:40
+300051,IT,user21,user21,LAPTOP-11,B92-6003:user21,127.0.0.1,52.90.116.9,Program start,,Windows,10.4.1.2,01-08-2026 10:42
+300052,HR,user22,user22,LAPTOP-12,B95-4173:user22,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 10:44
+300053,IT,user23,user23,LAPTOP-13,B95-3213:user23,10.20.161.238,52.63.1.176,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 10:46
+300054,HR,user24,user24,LAPTOP-14,B97-7656:user24,10.20.162.230,52.121.235.170,Program closed,,Windows,10.3.0.0,01-08-2026 10:48
+300055,WORKGROUP,user25,user25,LAPTOP-15,B99-1704:user25,10.20.161.23,,Program closed,,Windows,10.3.0.0,01-08-2026 10:50
+300056,HR,user26,user26,LAPTOP-16,B92-8257:user26,10.20.163.169,,Program start,,Windows,10.3.0.0,01-08-2026 10:52
+300057,ENG,user27,user27,LAPTOP-17,B95-2182:user27,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 10:54
+300058,ENG,user28,user28,LAPTOP-18,B93-2069:user28,10.20.167.83,,Program start,,Windows,10.3.0.0,01-08-2026 10:56
+300059,IT,user29,user29,LAPTOP-19,B93-6745:user29,10.20.168.222,52.22.220.87,Program start,,Windows,10.4.1.2,01-08-2026 10:58
+300060,IT,user0,user0,LAPTOP-20,B94-8382:user0,10.20.164.193,,Program start,,Windows,10.3.0.0,01-08-2026 11:00
+300061,WORKGROUP,user1,user1,LAPTOP-21,B95-2298:user1,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 11:02
+300062,HR,user2,user2,LAPTOP-22,B98-8954:user2,10.20.164.150,52.90.200.200,Program start,,Windows,10.4.1.2,01-08-2026 11:04
+300063,WORKGROUP,user3,user3,LAPTOP-23,B93-5436:user3,10.20.162.186,52.68.154.176,Program start,,Windows,10.3.0.0,01-08-2026 11:06
+300064,ENG,user4,user4,LAPTOP-24,B97-8209:user4,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 11:08
+300065,IT,user5,user5,LAPTOP-25,B98-1110:user5,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 11:10
+300066,FIN,user6,user6,LAPTOP-26,B94-9116:user6,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 11:12
+300067,WORKGROUP,user7,user7,LAPTOP-27,B98-8467:user7,10.20.167.111,,Program start,,Windows,10.3.0.0,01-08-2026 11:14
+300068,IT,user8,user8,LAPTOP-28,B97-5028:user8,127.0.0.1,52.19.136.197,Program start,,Windows,10.4.1.2,01-08-2026 11:16
+300069,WORKGROUP,user9,user9,LAPTOP-29,B97-4223:user9,10.20.169.52,,Program start,,Windows,10.4.1.2,01-08-2026 11:18
+300070,HR,user10,user10,LAPTOP-30,B94-2854:user10,10.20.167.90,,Program closed,,Windows,10.4.1.2,01-08-2026 11:20
+300071,HR,user11,user11,LAPTOP-31,B96-2674:user11,10.20.165.32,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 11:22
+300072,FIN,user12,user12,LAPTOP-32,B93-9554:user12,10.20.161.222,,Program start,,Windows,10.4.1.2,01-08-2026 11:24
+300073,FIN,user13,user13,LAPTOP-33,B98-7632:user13,10.20.163.240,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 11:26
+300074,OPS,user14,user14,LAPTOP-34,B97-6540:user14,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 11:28
+300075,ENG,user15,user15,LAPTOP-35,B98-5828:user15,10.20.164.32,,User logon,,Windows,10.4.1.2,01-08-2026 11:30
+300076,IT,user16,user16,LAPTOP-36,B96-4887:user16,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 11:32
+300077,FIN,user17,user17,LAPTOP-37,B98-3804:user17,10.20.161.68,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 11:34
+300078,HR,user18,user18,LAPTOP-38,B98-6266:user18,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 11:36
+300079,FIN,user19,user19,LAPTOP-39,B98-7865:user19,10.20.164.238,,Program start,,Windows,10.4.1.2,01-08-2026 11:38
+300080,ENG,user20,user20,LAPTOP-00,B97-4394:user20,10.20.164.96,52.196.197.84,Program closed,,Windows,10.4.1.2,01-08-2026 11:40
+300081,OPS,user21,user21,LAPTOP-01,B96-9000:user21,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 11:42
+300082,FIN,user22,user22,LAPTOP-02,B91-6645:user22,10.20.164.49,,Program closed,,Windows,10.4.1.2,01-08-2026 11:44
+300083,OPS,user23,user23,LAPTOP-03,B96-4659:user23,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 11:46
+300084,IT,user24,user24,LAPTOP-04,B99-9096:user24,10.20.167.103,,Program closed,,Windows,10.3.0.0,01-08-2026 11:48
+300085,IT,user25,user25,LAPTOP-05,B91-4548:user25,127.0.0.1,52.55.90.87,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 11:50
+300086,FIN,user26,user26,LAPTOP-06,B94-9351:user26,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 11:52
+300087,ENG,user27,user27,LAPTOP-07,B95-8054:user27,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 11:54
+300088,OPS,user28,user28,LAPTOP-08,B99-9240:user28,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 11:56
+300089,IT,user29,user29,LAPTOP-09,B92-4898:user29,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 11:58
+300090,IT,user0,user0,LAPTOP-10,B99-2440:user0,10.20.161.234,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 12:00
+300091,IT,user1,user1,LAPTOP-11,B97-5417:user1,10.20.167.68,52.118.143.148,Program closed,,Windows,10.4.1.2,01-08-2026 12:02
+300092,IT,user2,user2,LAPTOP-12,B93-9794:user2,10.20.166.17,,Program closed,,Windows,10.3.0.0,01-08-2026 12:04
+300093,ENG,user3,user3,LAPTOP-13,B91-1074:user3,10.20.166.171,,Program closed,,Windows,10.4.1.2,01-08-2026 12:06
+300094,OPS,user4,user4,LAPTOP-14,B94-5902:user4,10.20.169.96,,Program closed,,Windows,10.4.1.2,01-08-2026 12:08
+300095,FIN,user5,user5,LAPTOP-15,B96-3429:user5,10.20.167.111,52.151.9.234,Program closed,,Windows,10.3.0.0,01-08-2026 12:10
+300096,WORKGROUP,user6,user6,LAPTOP-16,B97-3358:user6,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 12:12
+300097,OPS,user7,user7,LAPTOP-17,B95-5916:user7,127.0.0.1,52.132.147.150,Program closed,,Windows,10.4.1.2,01-08-2026 12:14
+300098,FIN,user8,user8,LAPTOP-18,B99-2332:user8,10.20.162.150,52.45.254.212,User logon,,Windows,10.4.1.2,01-08-2026 12:16
+300099,IT,user9,user9,LAPTOP-19,B92-6471:user9,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 12:18
+300100,FIN,user10,user10,LAPTOP-20,B94-5668:user10,10.20.166.121,52.10.215.167,Program closed,,Windows,10.4.1.2,01-08-2026 12:20
+300101,IT,user11,user11,LAPTOP-21,B93-2285:user11,10.20.162.214,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 12:22
+300102,HR,user12,user12,LAPTOP-22,B92-2932:user12,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 12:24
+300103,HR,user13,user13,LAPTOP-23,B97-2237:user13,10.20.164.218,,Program start,,Windows,10.4.1.2,01-08-2026 12:26
+300104,IT,user14,user14,LAPTOP-24,B93-7880:user14,127.0.0.1,52.165.94.225,Program start,,Windows,10.3.0.0,01-08-2026 12:28
+300105,HR,user15,user15,LAPTOP-25,B92-3094:user15,10.20.161.79,,Program start,,Windows,10.4.1.2,01-08-2026 12:30
+300106,WORKGROUP,user16,user16,LAPTOP-26,B97-2931:user16,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 12:32
+300107,IT,user17,user17,LAPTOP-27,B99-1821:user17,10.20.161.141,,Program start,,Windows,10.4.1.2,01-08-2026 12:34
+300108,OPS,user18,user18,LAPTOP-28,B91-1684:user18,10.20.166.60,52.135.8.138,Program start,,Windows,10.3.0.0,01-08-2026 12:36
+300109,HR,user19,user19,LAPTOP-29,B95-7240:user19,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 12:38
+300110,ENG,user20,user20,LAPTOP-30,B99-1083:user20,127.0.0.1,52.176.229.16,Program start,,Windows,10.4.1.2,01-08-2026 12:40
+300111,FIN,user21,user21,LAPTOP-31,B98-8612:user21,127.0.0.1,52.127.153.88,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 12:42
+300112,ENG,user22,user22,LAPTOP-32,B99-9377:user22,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 12:44
+300113,FIN,user23,user23,LAPTOP-33,B97-6193:user23,10.20.162.102,52.148.152.185,Program start,,Windows,10.4.1.2,01-08-2026 12:46
+300114,OPS,user24,user24,LAPTOP-34,B98-5640:user24,10.20.166.126,,Program closed,,Windows,10.3.0.0,01-08-2026 12:48
+300115,IT,user25,user25,LAPTOP-35,B99-4345:user25,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 12:50
+300116,IT,user26,user26,LAPTOP-36,B91-2533:user26,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 12:52
+300117,ENG,user27,user27,LAPTOP-37,B97-4590:user27,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 12:54
+300118,HR,user28,user28,LAPTOP-38,B94-8174:user28,10.20.163.222,52.75.190.105,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 12:56
+300119,WORKGROUP,user29,user29,LAPTOP-39,B96-7809:user29,10.20.161.135,52.28.34.54,Program start,,Windows,10.4.1.2,01-08-2026 12:58
+300120,WORKGROUP,user0,user0,LAPTOP-00,B98-8492:user0,10.20.165.163,52.79.45.70,Program start,,Windows,10.3.0.0,01-08-2026 13:00
+300121,OPS,user1,user1,LAPTOP-01,B98-3864:user1,10.20.168.176,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 13:02
+300122,FIN,user2,user2,LAPTOP-02,B97-2545:user2,10.20.168.73,52.84.102.103,Program closed,,Windows,10.4.1.2,01-08-2026 13:04
+300123,WORKGROUP,user3,user3,LAPTOP-03,B92-3660:user3,10.20.163.201,,Program closed,,Windows,10.4.1.2,01-08-2026 13:06
+300124,FIN,user4,user4,LAPTOP-04,B95-9103:user4,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 13:08
+300125,FIN,user5,user5,LAPTOP-05,B95-3766:user5,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 13:10
+300126,ENG,user6,user6,LAPTOP-06,B98-6628:user6,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 13:12
+300127,ENG,user7,user7,LAPTOP-07,B97-8959:user7,127.0.0.1,52.54.28.203,Program closed,,Windows,10.4.1.2,01-08-2026 13:14
+300128,FIN,user8,user8,LAPTOP-08,B94-6105:user8,10.20.164.149,52.58.151.69,User logon,,Windows,10.4.1.2,01-08-2026 13:16
+300129,FIN,user9,user9,LAPTOP-09,B92-3840:user9,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 13:18
+300130,ENG,user10,user10,LAPTOP-10,B92-4457:user10,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 13:20
+300131,FIN,user11,user11,LAPTOP-11,B95-4265:user11,10.20.168.223,52.108.64.16,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 13:22
+300132,HR,user12,user12,LAPTOP-12,B96-6529:user12,127.0.0.1,52.187.17.145,Program closed,,Windows,10.3.0.0,01-08-2026 13:24
+300133,OPS,user13,user13,LAPTOP-13,B99-8062:user13,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 13:26
+300134,WORKGROUP,user14,user14,LAPTOP-14,B92-3991:user14,10.20.165.239,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 13:28
+300135,OPS,user15,user15,LAPTOP-15,B93-7373:user15,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 13:30
+300136,ENG,user16,user16,LAPTOP-16,B91-3685:user16,10.20.165.21,,Program closed,,Windows,10.4.1.2,01-08-2026 13:32
+300137,WORKGROUP,user17,user17,LAPTOP-17,B95-3890:user17,10.20.167.60,,Program closed,,Windows,10.4.1.2,01-08-2026 13:34
+300138,FIN,user18,user18,LAPTOP-18,B91-1799:user18,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 13:36
+300139,IT,user19,user19,LAPTOP-19,B91-4286:user19,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 13:38
+300140,OPS,user20,user20,LAPTOP-20,B95-1472:user20,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 13:40
+300141,ENG,user21,user21,LAPTOP-21,B96-8827:user21,10.20.167.235,52.39.173.38,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 13:42
+300142,IT,user22,user22,LAPTOP-22,B95-1765:user22,10.20.168.16,52.187.15.166,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 13:44
+300143,ENG,user23,user23,LAPTOP-23,B92-2532:user23,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 13:46
+300144,WORKGROUP,user24,user24,LAPTOP-24,B99-1879:user24,10.20.169.243,,Program closed,,Windows,10.3.0.0,01-08-2026 13:48
+300145,FIN,user25,user25,LAPTOP-25,B96-3886:user25,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 13:50
+300146,OPS,user26,user26,LAPTOP-26,B91-4648:user26,10.20.163.127,,Program start,,Windows,10.3.0.0,01-08-2026 13:52
+300147,OPS,user27,user27,LAPTOP-27,B93-1312:user27,127.0.0.1,52.46.160.183,Program closed,,Windows,10.3.0.0,01-08-2026 13:54
+300148,OPS,user28,user28,LAPTOP-28,B92-4199:user28,10.20.163.228,,Program closed,,Windows,10.3.0.0,01-08-2026 13:56
+300149,ENG,user29,user29,LAPTOP-29,B99-7342:user29,10.20.161.245,52.43.33.148,Program start,,Windows,10.4.1.2,01-08-2026 13:58
+300150,HR,user0,user0,LAPTOP-30,B93-9850:user0,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 14:00
+300151,IT,user1,user1,LAPTOP-31,B97-7520:user1,127.0.0.1,52.83.73.240,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 14:02
+300152,HR,user2,user2,LAPTOP-32,B97-5574:user2,10.20.169.242,,Program closed,,Windows,10.3.0.0,01-08-2026 14:04
+300153,WORKGROUP,user3,user3,LAPTOP-33,B92-7608:user3,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 14:06
+300154,IT,user4,user4,LAPTOP-34,B94-6117:user4,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 14:08
+300155,ENG,user5,user5,LAPTOP-35,B91-1909:user5,10.20.169.196,,Program start,,Windows,10.4.1.2,01-08-2026 14:10
+300156,ENG,user6,user6,LAPTOP-36,B97-9877:user6,10.20.167.245,,Program closed,,Windows,10.4.1.2,01-08-2026 14:12
+300157,WORKGROUP,user7,user7,LAPTOP-37,B92-4346:user7,10.20.163.49,,Program start,,Windows,10.3.0.0,01-08-2026 14:14
+300158,FIN,user8,user8,LAPTOP-38,B98-3142:user8,10.20.161.76,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 14:16
+300159,HR,user9,user9,LAPTOP-39,B98-4794:user9,10.20.165.164,,Program closed,,Windows,10.3.0.0,01-08-2026 14:18
+300160,HR,user10,user10,LAPTOP-00,B98-9185:user10,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 14:20
+300161,WORKGROUP,user11,user11,LAPTOP-01,B93-6151:user11,10.20.169.152,,Program start,,Windows,10.3.0.0,01-08-2026 14:22
+300162,IT,user12,user12,LAPTOP-02,B92-8237:user12,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 14:24
+300163,OPS,user13,user13,LAPTOP-03,B91-1628:user13,127.0.0.1,52.97.84.150,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 14:26
+300164,WORKGROUP,user14,user14,LAPTOP-04,B91-3927:user14,10.20.168.38,52.33.49.55,Program start,,Windows,10.4.1.2,01-08-2026 14:28
+300165,HR,user15,user15,LAPTOP-05,B99-6537:user15,10.20.167.230,,Program closed,,Windows,10.4.1.2,01-08-2026 14:30
+300166,HR,user16,user16,LAPTOP-06,B98-9450:user16,10.20.169.63,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 14:32
+300167,OPS,user17,user17,LAPTOP-07,B96-5499:user17,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 14:34
+300168,WORKGROUP,user18,user18,LAPTOP-08,B95-8813:user18,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 14:36
+300169,IT,user19,user19,LAPTOP-09,B94-4036:user19,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 14:38
+300170,WORKGROUP,user20,user20,LAPTOP-10,B92-8564:user20,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 14:40
+300171,FIN,user21,user21,LAPTOP-11,B94-2172:user21,10.20.168.227,,Program closed,,Windows,10.4.1.2,01-08-2026 14:42
+300172,FIN,user22,user22,LAPTOP-12,B99-5351:user22,10.20.163.222,,Program start,,Windows,10.3.0.0,01-08-2026 14:44
+300173,ENG,user23,user23,LAPTOP-13,B99-3950:user23,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 14:46
+300174,HR,user24,user24,LAPTOP-14,B93-8983:user24,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 14:48
+300175,WORKGROUP,user25,user25,LAPTOP-15,B95-1188:user25,10.20.165.237,,Program closed,,Windows,10.3.0.0,01-08-2026 14:50
+300176,OPS,user26,user26,LAPTOP-16,B91-3261:user26,10.20.164.76,52.29.65.250,User logon,,Windows,10.4.1.2,01-08-2026 14:52
+300177,HR,user27,user27,LAPTOP-17,B99-3560:user27,10.20.161.64,52.132.2.234,Program closed,,Windows,10.3.0.0,01-08-2026 14:54
+300178,ENG,user28,user28,LAPTOP-18,B97-2787:user28,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 14:56
+300179,OPS,user29,user29,LAPTOP-19,B98-5146:user29,10.20.166.81,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 14:58
+300180,OPS,user0,user0,LAPTOP-20,B95-9136:user0,10.20.165.172,,Program start,,Windows,10.3.0.0,01-08-2026 15:00
+300181,WORKGROUP,user1,user1,LAPTOP-21,B91-6211:user1,10.20.167.109,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 15:02
+300182,FIN,user2,user2,LAPTOP-22,B96-6923:user2,10.20.166.163,,Program closed,,Windows,10.4.1.2,01-08-2026 15:04
+300183,ENG,user3,user3,LAPTOP-23,B98-5784:user3,10.20.169.142,52.193.109.199,Program start,,Windows,10.4.1.2,01-08-2026 15:06
+300184,HR,user4,user4,LAPTOP-24,B99-7617:user4,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 15:08
+300185,IT,user5,user5,LAPTOP-25,B98-5921:user5,10.20.165.145,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 15:10
+300186,OPS,user6,user6,LAPTOP-26,B91-1005:user6,10.20.168.85,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 15:12
+300187,FIN,user7,user7,LAPTOP-27,B96-8406:user7,10.20.162.15,52.120.22.100,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 15:14
+300188,ENG,user8,user8,LAPTOP-28,B97-9799:user8,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 15:16
+300189,HR,user9,user9,LAPTOP-29,B92-2025:user9,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 15:18
+300190,HR,user10,user10,LAPTOP-30,B91-7089:user10,127.0.0.1,,User logon,,Windows,10.3.0.0,01-08-2026 15:20
+300191,FIN,user11,user11,LAPTOP-31,B97-7826:user11,10.20.162.123,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 15:22
+300192,OPS,user12,user12,LAPTOP-32,B95-9650:user12,127.0.0.1,,User logon,,Windows,10.3.0.0,01-08-2026 15:24
+300193,OPS,user13,user13,LAPTOP-33,B95-4672:user13,10.20.168.233,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 15:26
+300194,HR,user14,user14,LAPTOP-34,B91-9564:user14,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 15:28
+300195,ENG,user15,user15,LAPTOP-35,B98-7455:user15,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 15:30
+300196,IT,user16,user16,LAPTOP-36,B93-7646:user16,10.20.166.68,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 15:32
+300197,FIN,user17,user17,LAPTOP-37,B95-3038:user17,10.20.168.32,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 15:34
+300198,HR,user18,user18,LAPTOP-38,B93-7757:user18,10.20.161.40,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 15:36
+300199,OPS,user19,user19,LAPTOP-39,B91-4988:user19,10.20.165.61,,Program start,,Windows,10.3.0.0,01-08-2026 15:38
+300200,IT,user20,user20,LAPTOP-00,B98-1962:user20,10.20.164.225,,User logon,,Windows,10.3.0.0,01-08-2026 15:40
+300201,ENG,user21,user21,LAPTOP-01,B99-5027:user21,10.20.169.103,,Program closed,,Windows,10.4.1.2,01-08-2026 15:42
+300202,FIN,user22,user22,LAPTOP-02,B98-1922:user22,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 15:44
+300203,IT,user23,user23,LAPTOP-03,B95-5356:user23,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 15:46
+300204,FIN,user24,user24,LAPTOP-04,B97-2611:user24,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 15:48
+300205,FIN,user25,user25,LAPTOP-05,B94-6609:user25,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 15:50
+300206,HR,user26,user26,LAPTOP-06,B97-1998:user26,127.0.0.1,52.182.138.57,Program closed,,Windows,10.4.1.2,01-08-2026 15:52
+300207,FIN,user27,user27,LAPTOP-07,B92-7550:user27,10.20.161.184,,Program start,,Windows,10.3.0.0,01-08-2026 15:54
+300208,OPS,user28,user28,LAPTOP-08,B99-4175:user28,10.20.165.19,,User logon,,Windows,10.3.0.0,01-08-2026 15:56
+300209,OPS,user29,user29,LAPTOP-09,B97-5885:user29,10.20.166.59,,User logon,,Windows,10.4.1.2,01-08-2026 15:58
+300210,HR,user0,user0,LAPTOP-10,B98-6603:user0,10.20.164.169,,Program start,,Windows,10.4.1.2,01-08-2026 16:00
+300211,ENG,user1,user1,LAPTOP-11,B91-7640:user1,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 16:02
+300212,FIN,user2,user2,LAPTOP-12,B93-3537:user2,10.20.168.185,,Program closed,,Windows,10.3.0.0,01-08-2026 16:04
+300213,OPS,user3,user3,LAPTOP-13,B93-8856:user3,127.0.0.1,52.166.6.238,Program closed,,Windows,10.4.1.2,01-08-2026 16:06
+300214,IT,user4,user4,LAPTOP-14,B93-5152:user4,127.0.0.1,52.162.7.42,Program start,,Windows,10.4.1.2,01-08-2026 16:08
+300215,IT,user5,user5,LAPTOP-15,B98-3227:user5,10.20.161.163,,Program closed,,Windows,10.4.1.2,01-08-2026 16:10
+300216,ENG,user6,user6,LAPTOP-16,B96-6868:user6,10.20.169.204,52.72.92.11,Program start,,Windows,10.3.0.0,01-08-2026 16:12
+300217,WORKGROUP,user7,user7,LAPTOP-17,B99-7657:user7,127.0.0.1,52.47.67.9,Program closed,,Windows,10.3.0.0,01-08-2026 16:14
+300218,HR,user8,user8,LAPTOP-18,B95-2486:user8,10.20.166.240,,User logon,,Windows,10.4.1.2,01-08-2026 16:16
+300219,FIN,user9,user9,LAPTOP-19,B94-2234:user9,127.0.0.1,52.177.189.228,Program closed,,Windows,10.4.1.2,01-08-2026 16:18
+300220,OPS,user10,user10,LAPTOP-20,B93-3878:user10,10.20.165.107,,Program closed,,Windows,10.3.0.0,01-08-2026 16:20
+300221,IT,user11,user11,LAPTOP-21,B98-2320:user11,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 16:22
+300222,OPS,user12,user12,LAPTOP-22,B96-5269:user12,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 16:24
+300223,HR,user13,user13,LAPTOP-23,B92-6699:user13,10.20.168.10,,Program start,,Windows,10.3.0.0,01-08-2026 16:26
+300224,FIN,user14,user14,LAPTOP-24,B93-9374:user14,127.0.0.1,52.141.153.93,User logon,,Windows,10.4.1.2,01-08-2026 16:28
+300225,HR,user15,user15,LAPTOP-25,B96-5676:user15,127.0.0.1,52.144.242.220,Program start,,Windows,10.4.1.2,01-08-2026 16:30
+300226,ENG,user16,user16,LAPTOP-26,B91-1925:user16,10.20.162.56,52.161.159.210,Program closed,,Windows,10.4.1.2,01-08-2026 16:32
+300227,IT,user17,user17,LAPTOP-27,B94-6285:user17,127.0.0.1,52.55.228.62,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 16:34
+300228,WORKGROUP,user18,user18,LAPTOP-28,B97-7826:user18,10.20.167.224,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 16:36
+300229,OPS,user19,user19,LAPTOP-29,B96-1300:user19,10.20.169.142,52.193.22.250,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 16:38
+300230,FIN,user20,user20,LAPTOP-30,B96-8074:user20,10.20.166.169,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 16:40
+300231,WORKGROUP,user21,user21,LAPTOP-31,B93-3600:user21,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 16:42
+300232,ENG,user22,user22,LAPTOP-32,B94-1082:user22,127.0.0.1,52.11.206.17,Program closed,,Windows,10.3.0.0,01-08-2026 16:44
+300233,IT,user23,user23,LAPTOP-33,B99-2001:user23,10.20.162.209,,Program closed,,Windows,10.4.1.2,01-08-2026 16:46
+300234,FIN,user24,user24,LAPTOP-34,B92-8553:user24,127.0.0.1,52.122.91.221,Program start,,Windows,10.4.1.2,01-08-2026 16:48
+300235,ENG,user25,user25,LAPTOP-35,B95-4485:user25,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 16:50
+300236,HR,user26,user26,LAPTOP-36,B91-7561:user26,10.20.166.89,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 16:52
+300237,OPS,user27,user27,LAPTOP-37,B94-6202:user27,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 16:54
+300238,FIN,user28,user28,LAPTOP-38,B96-5669:user28,10.20.165.99,,Program closed,,Windows,10.4.1.2,01-08-2026 16:56
+300239,WORKGROUP,user29,user29,LAPTOP-39,B98-2267:user29,10.20.168.109,,Program start,,Windows,10.3.0.0,01-08-2026 16:58
+300240,ENG,user0,user0,LAPTOP-00,B99-3041:user0,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 17:00
+300241,WORKGROUP,user1,user1,LAPTOP-01,B96-6034:user1,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 17:02
+300242,FIN,user2,user2,LAPTOP-02,B97-5704:user2,10.20.162.118,,Program closed,,Windows,10.4.1.2,01-08-2026 17:04
+300243,HR,user3,user3,LAPTOP-03,B96-8840:user3,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 17:06
+300244,HR,user4,user4,LAPTOP-04,B94-3757:user4,127.0.0.1,52.171.236.22,Program start,,Windows,10.3.0.0,01-08-2026 17:08
+300245,FIN,user5,user5,LAPTOP-05,B96-9081:user5,10.20.163.230,,Program start,,Windows,10.3.0.0,01-08-2026 17:10
+300246,WORKGROUP,user6,user6,LAPTOP-06,B99-7080:user6,10.20.169.61,,Program closed,,Windows,10.4.1.2,01-08-2026 17:12
+300247,FIN,user7,user7,LAPTOP-07,B92-1907:user7,10.20.167.71,52.117.3.120,Program closed,,Windows,10.4.1.2,01-08-2026 17:14
+300248,ENG,user8,user8,LAPTOP-08,B97-7072:user8,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 17:16
+300249,HR,user9,user9,LAPTOP-09,B96-6947:user9,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 17:18
+300250,IT,user10,user10,LAPTOP-10,B94-8939:user10,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 17:20
+300251,FIN,user11,user11,LAPTOP-11,B98-5394:user11,10.20.169.38,52.148.99.176,Program start,,Windows,10.3.0.0,01-08-2026 17:22
+300252,IT,user12,user12,LAPTOP-12,B96-1093:user12,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 17:24
+300253,FIN,user13,user13,LAPTOP-13,B99-8589:user13,10.20.163.139,,Program closed,,Windows,10.4.1.2,01-08-2026 17:26
+300254,ENG,user14,user14,LAPTOP-14,B96-5810:user14,127.0.0.1,52.173.81.92,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 17:28
+300255,IT,user15,user15,LAPTOP-15,B97-1163:user15,10.20.164.203,52.178.68.95,Program start,,Windows,10.4.1.2,01-08-2026 17:30
+300256,WORKGROUP,user16,user16,LAPTOP-16,B93-5929:user16,10.20.169.227,,Program closed,,Windows,10.4.1.2,01-08-2026 17:32
+300257,FIN,user17,user17,LAPTOP-17,B95-1615:user17,10.20.168.210,,Program start,,Windows,10.4.1.2,01-08-2026 17:34
+300258,FIN,user18,user18,LAPTOP-18,B94-2310:user18,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 17:36
+300259,FIN,user19,user19,LAPTOP-19,B96-2291:user19,10.20.161.166,,Program start,,Windows,10.3.0.0,01-08-2026 17:38
+300260,OPS,user20,user20,LAPTOP-20,B94-2022:user20,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 17:40
+300261,WORKGROUP,user21,user21,LAPTOP-21,B92-9859:user21,10.20.162.213,,Program start,,Windows,10.3.0.0,01-08-2026 17:42
+300262,FIN,user22,user22,LAPTOP-22,B97-5035:user22,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 17:44
+300263,FIN,user23,user23,LAPTOP-23,B94-3852:user23,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 17:46
+300264,OPS,user24,user24,LAPTOP-24,B92-4531:user24,10.20.166.137,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 17:48
+300265,FIN,user25,user25,LAPTOP-25,B93-8352:user25,10.20.163.221,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 17:50
+300266,WORKGROUP,user26,user26,LAPTOP-26,B99-4566:user26,10.20.169.99,,Program closed,,Windows,10.4.1.2,01-08-2026 17:52
+300267,OPS,user27,user27,LAPTOP-27,B96-9618:user27,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 17:54
+300268,FIN,user28,user28,LAPTOP-28,B95-3424:user28,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 17:56
+300269,HR,user29,user29,LAPTOP-29,B99-9912:user29,127.0.0.1,52.38.110.230,Program start,,Windows,10.4.1.2,01-08-2026 17:58
+300270,WORKGROUP,user0,user0,LAPTOP-30,B98-4593:user0,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 18:00
+300271,OPS,user1,user1,LAPTOP-31,B99-5708:user1,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 18:02
+300272,FIN,user2,user2,LAPTOP-32,B94-8205:user2,10.20.162.116,52.189.6.144,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 18:04
+300273,HR,user3,user3,LAPTOP-33,B96-9735:user3,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 18:06
+300274,ENG,user4,user4,LAPTOP-34,B93-8628:user4,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 18:08
+300275,ENG,user5,user5,LAPTOP-35,B97-6965:user5,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 18:10
+300276,ENG,user6,user6,LAPTOP-36,B92-3946:user6,127.0.0.1,52.33.191.200,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 18:12
+300277,ENG,user7,user7,LAPTOP-37,B97-9945:user7,10.20.163.203,,Program closed,,Windows,10.3.0.0,01-08-2026 18:14
+300278,WORKGROUP,user8,user8,LAPTOP-38,B92-2040:user8,10.20.167.82,,Program start,,Windows,10.3.0.0,01-08-2026 18:16
+300279,HR,user9,user9,LAPTOP-39,B91-9301:user9,10.20.169.230,,Program start,,Windows,10.4.1.2,01-08-2026 18:18
+300280,IT,user10,user10,LAPTOP-00,B96-1888:user10,127.0.0.1,52.71.239.79,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 18:20
+300281,IT,user11,user11,LAPTOP-01,B91-4053:user11,127.0.0.1,52.80.76.194,Program start,,Windows,10.3.0.0,01-08-2026 18:22
+300282,OPS,user12,user12,LAPTOP-02,B94-9297:user12,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 18:24
+300283,HR,user13,user13,LAPTOP-03,B95-7460:user13,10.20.169.75,52.127.16.170,Program closed,,Windows,10.4.1.2,01-08-2026 18:26
+300284,FIN,user14,user14,LAPTOP-04,B99-6410:user14,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 18:28
+300285,HR,user15,user15,LAPTOP-05,B99-5153:user15,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 18:30
+300286,ENG,user16,user16,LAPTOP-06,B99-8809:user16,10.20.167.162,,Program closed,,Windows,10.3.0.0,01-08-2026 18:32
+300287,HR,user17,user17,LAPTOP-07,B99-3718:user17,10.20.165.235,,Program closed,,Windows,10.3.0.0,01-08-2026 18:34
+300288,WORKGROUP,user18,user18,LAPTOP-08,B93-9901:user18,10.20.164.191,,Program closed,,Windows,10.4.1.2,01-08-2026 18:36
+300289,WORKGROUP,user19,user19,LAPTOP-09,B98-4934:user19,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 18:38
+300290,WORKGROUP,user20,user20,LAPTOP-10,B95-8561:user20,10.20.167.147,52.79.14.231,Program start,,Windows,10.3.0.0,01-08-2026 18:40
+300291,HR,user21,user21,LAPTOP-11,B98-4590:user21,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 18:42
+300292,WORKGROUP,user22,user22,LAPTOP-12,B98-1989:user22,127.0.0.1,,User logon,,Windows,10.4.1.2,01-08-2026 18:44
+300293,ENG,user23,user23,LAPTOP-13,B93-9377:user23,10.20.164.208,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 18:46
+300294,OPS,user24,user24,LAPTOP-14,B99-9616:user24,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 18:48
+300295,ENG,user25,user25,LAPTOP-15,B94-7664:user25,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 18:50
+300296,OPS,user26,user26,LAPTOP-16,B91-2836:user26,10.20.167.221,52.65.83.66,Program closed,,Windows,10.3.0.0,01-08-2026 18:52
+300297,WORKGROUP,user27,user27,LAPTOP-17,B97-8309:user27,10.20.165.164,52.80.123.213,Program closed,,Windows,10.4.1.2,01-08-2026 18:54
+300298,HR,user28,user28,LAPTOP-18,B93-2995:user28,10.20.165.241,,Program start,,Windows,10.4.1.2,01-08-2026 18:56
+300299,HR,user29,user29,LAPTOP-19,B97-2940:user29,10.20.164.103,,Program start,,Windows,10.4.1.2,01-08-2026 18:58
+300300,FIN,user0,user0,LAPTOP-20,B93-7037:user0,10.20.163.114,,Program closed,,Windows,10.4.1.2,01-08-2026 19:00
+300301,OPS,user1,user1,LAPTOP-21,B98-4035:user1,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 19:02
+300302,IT,user2,user2,LAPTOP-22,B95-4117:user2,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 19:04
+300303,FIN,user3,user3,LAPTOP-23,B93-7375:user3,10.20.165.188,,Program closed,,Windows,10.3.0.0,01-08-2026 19:06
+300304,FIN,user4,user4,LAPTOP-24,B93-2499:user4,10.20.168.103,52.49.88.160,Program closed,,Windows,10.4.1.2,01-08-2026 19:08
+300305,OPS,user5,user5,LAPTOP-25,B96-9142:user5,10.20.162.188,,Program start,,Windows,10.3.0.0,01-08-2026 19:10
+300306,HR,user6,user6,LAPTOP-26,B93-8433:user6,10.20.166.89,52.199.26.79,Program start,,Windows,10.4.1.2,01-08-2026 19:12
+300307,FIN,user7,user7,LAPTOP-27,B96-3213:user7,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 19:14
+300308,FIN,user8,user8,LAPTOP-28,B98-6949:user8,10.20.169.72,,Program closed,,Windows,10.4.1.2,01-08-2026 19:16
+300309,FIN,user9,user9,LAPTOP-29,B94-7361:user9,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 19:18
+300310,FIN,user10,user10,LAPTOP-30,B97-1020:user10,10.20.167.18,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 19:20
+300311,OPS,user11,user11,LAPTOP-31,B93-6156:user11,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 19:22
+300312,WORKGROUP,user12,user12,LAPTOP-32,B96-3481:user12,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 19:24
+300313,ENG,user13,user13,LAPTOP-33,B99-2929:user13,10.20.164.108,52.90.186.246,Program start,,Windows,10.3.0.0,01-08-2026 19:26
+300314,OPS,user14,user14,LAPTOP-34,B95-9410:user14,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 19:28
+300315,FIN,user15,user15,LAPTOP-35,B99-8382:user15,10.20.164.189,,Program closed,,Windows,10.3.0.0,01-08-2026 19:30
+300316,OPS,user16,user16,LAPTOP-36,B92-1562:user16,127.0.0.1,52.91.71.226,Program closed,,Windows,10.4.1.2,01-08-2026 19:32
+300317,OPS,user17,user17,LAPTOP-37,B99-9838:user17,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 19:34
+300318,ENG,user18,user18,LAPTOP-38,B91-7253:user18,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 19:36
+300319,OPS,user19,user19,LAPTOP-39,B95-5542:user19,10.20.164.191,52.104.1.39,Program closed,,Windows,10.3.0.0,01-08-2026 19:38
+300320,OPS,user20,user20,LAPTOP-00,B99-8041:user20,127.0.0.1,52.129.248.167,Program closed,,Windows,10.4.1.2,01-08-2026 19:40
+300321,HR,user21,user21,LAPTOP-01,B96-8341:user21,10.20.168.162,,Program closed,,Windows,10.3.0.0,01-08-2026 19:42
+300322,ENG,user22,user22,LAPTOP-02,B95-3892:user22,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 19:44
+300323,IT,user23,user23,LAPTOP-03,B92-2502:user23,10.20.166.197,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 19:46
+300324,FIN,user24,user24,LAPTOP-04,B98-1467:user24,127.0.0.1,52.177.127.229,Program closed,,Windows,10.4.1.2,01-08-2026 19:48
+300325,OPS,user25,user25,LAPTOP-05,B91-5441:user25,10.20.163.218,52.146.200.58,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 19:50
+300326,FIN,user26,user26,LAPTOP-06,B95-5636:user26,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 19:52
+300327,IT,user27,user27,LAPTOP-07,B99-7692:user27,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 19:54
+300328,HR,user28,user28,LAPTOP-08,B95-5731:user28,127.0.0.1,52.141.4.15,Program start,,Windows,10.4.1.2,01-08-2026 19:56
+300329,IT,user29,user29,LAPTOP-09,B98-5008:user29,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 19:58
+300330,IT,user0,user0,LAPTOP-10,B95-5966:user0,10.20.166.195,52.28.12.191,Program closed,,Windows,10.3.0.0,01-08-2026 20:00
+300331,OPS,user1,user1,LAPTOP-11,B95-9743:user1,10.20.163.209,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 20:02
+300332,FIN,user2,user2,LAPTOP-12,B96-1142:user2,127.0.0.1,52.77.236.145,Program closed,,Windows,10.4.1.2,01-08-2026 20:04
+300333,OPS,user3,user3,LAPTOP-13,B99-3640:user3,10.20.164.115,52.91.181.199,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 20:06
+300334,WORKGROUP,user4,user4,LAPTOP-14,B96-1612:user4,127.0.0.1,,User logon,,Windows,10.3.0.0,01-08-2026 20:08
+300335,IT,user5,user5,LAPTOP-15,B95-7122:user5,10.20.161.52,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 20:10
+300336,FIN,user6,user6,LAPTOP-16,B96-5962:user6,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 20:12
+300337,OPS,user7,user7,LAPTOP-17,B96-6167:user7,127.0.0.1,52.76.25.89,Program start,,Windows,10.3.0.0,01-08-2026 20:14
+300338,HR,user8,user8,LAPTOP-18,B91-7239:user8,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 20:16
+300339,FIN,user9,user9,LAPTOP-19,B98-7092:user9,10.20.166.81,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 20:18
+300340,WORKGROUP,user10,user10,LAPTOP-20,B97-7946:user10,127.0.0.1,52.89.111.134,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 20:20
+300341,HR,user11,user11,LAPTOP-21,B97-8326:user11,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 20:22
+300342,IT,user12,user12,LAPTOP-22,B94-7936:user12,10.20.165.175,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 20:24
+300343,HR,user13,user13,LAPTOP-23,B92-7997:user13,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 20:26
+300344,FIN,user14,user14,LAPTOP-24,B97-3138:user14,10.20.169.185,52.55.181.173,Program start,,Windows,10.3.0.0,01-08-2026 20:28
+300345,IT,user15,user15,LAPTOP-25,B93-7951:user15,10.20.167.117,52.184.123.123,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 20:30
+300346,HR,user16,user16,LAPTOP-26,B98-4341:user16,10.20.164.248,,Program start,,Windows,10.4.1.2,01-08-2026 20:32
+300347,IT,user17,user17,LAPTOP-27,B96-9956:user17,10.20.164.168,52.65.97.100,User logon,,Windows,10.3.0.0,01-08-2026 20:34
+300348,HR,user18,user18,LAPTOP-28,B95-4835:user18,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 20:36
+300349,IT,user19,user19,LAPTOP-29,B93-5529:user19,10.20.165.115,,Program closed,,Windows,10.4.1.2,01-08-2026 20:38
+300350,HR,user20,user20,LAPTOP-30,B97-7759:user20,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 20:40
+300351,IT,user21,user21,LAPTOP-31,B93-7023:user21,127.0.0.1,52.195.46.131,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 20:42
+300352,ENG,user22,user22,LAPTOP-32,B97-4485:user22,10.20.169.93,52.62.239.46,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 20:44
+300353,OPS,user23,user23,LAPTOP-33,B99-7508:user23,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 20:46
+300354,FIN,user24,user24,LAPTOP-34,B93-3543:user24,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 20:48
+300355,OPS,user25,user25,LAPTOP-35,B94-9991:user25,10.20.161.225,,Program start,,Windows,10.4.1.2,01-08-2026 20:50
+300356,FIN,user26,user26,LAPTOP-36,B95-7220:user26,127.0.0.1,52.93.84.37,Program closed,,Windows,10.3.0.0,01-08-2026 20:52
+300357,ENG,user27,user27,LAPTOP-37,B99-5877:user27,127.0.0.1,52.57.182.246,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 20:54
+300358,WORKGROUP,user28,user28,LAPTOP-38,B91-4929:user28,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 20:56
+300359,ENG,user29,user29,LAPTOP-39,B97-5260:user29,10.20.165.212,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 20:58
+300360,OPS,user0,user0,LAPTOP-00,B95-7113:user0,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 21:00
+300361,HR,user1,user1,LAPTOP-01,B95-2906:user1,10.20.162.240,,User logon,,Windows,10.3.0.0,01-08-2026 21:02
+300362,ENG,user2,user2,LAPTOP-02,B92-5609:user2,10.20.167.119,,Program start,,Windows,10.4.1.2,01-08-2026 21:04
+300363,OPS,user3,user3,LAPTOP-03,B91-8388:user3,127.0.0.1,52.28.56.100,User logon,,Windows,10.3.0.0,01-08-2026 21:06
+300364,IT,user4,user4,LAPTOP-04,B98-2242:user4,10.20.162.219,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 21:08
+300365,HR,user5,user5,LAPTOP-05,B93-8025:user5,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 21:10
+300366,FIN,user6,user6,LAPTOP-06,B96-8682:user6,10.20.161.38,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 21:12
+300367,ENG,user7,user7,LAPTOP-07,B99-5006:user7,10.20.161.236,,Program closed,,Windows,10.4.1.2,01-08-2026 21:14
+300368,WORKGROUP,user8,user8,LAPTOP-08,B99-8003:user8,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 21:16
+300369,ENG,user9,user9,LAPTOP-09,B93-8720:user9,10.20.169.70,,Program start,,Windows,10.4.1.2,01-08-2026 21:18
+300370,ENG,user10,user10,LAPTOP-10,B91-4150:user10,10.20.166.61,,Program closed,,Windows,10.4.1.2,01-08-2026 21:20
+300371,OPS,user11,user11,LAPTOP-11,B97-4149:user11,127.0.0.1,,User logon,,Windows,10.4.1.2,01-08-2026 21:22
+300372,ENG,user12,user12,LAPTOP-12,B91-6529:user12,10.20.165.219,52.171.42.99,Program start,,Windows,10.4.1.2,01-08-2026 21:24
+300373,HR,user13,user13,LAPTOP-13,B97-4711:user13,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 21:26
+300374,FIN,user14,user14,LAPTOP-14,B94-1607:user14,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 21:28
+300375,FIN,user15,user15,LAPTOP-15,B91-8771:user15,10.20.164.10,52.80.29.232,Program start,,Windows,10.4.1.2,01-08-2026 21:30
+300376,OPS,user16,user16,LAPTOP-16,B98-3304:user16,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 21:32
+300377,WORKGROUP,user17,user17,LAPTOP-17,B94-8370:user17,10.20.163.57,,User logon,,Windows,10.4.1.2,01-08-2026 21:34
+300378,IT,user18,user18,LAPTOP-18,B91-4928:user18,10.20.167.186,,Program closed,,Windows,10.4.1.2,01-08-2026 21:36
+300379,OPS,user19,user19,LAPTOP-19,B98-5757:user19,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 21:38
+300380,IT,user20,user20,LAPTOP-20,B93-8482:user20,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 21:40
+300381,WORKGROUP,user21,user21,LAPTOP-21,B94-3424:user21,10.20.163.169,,Program closed,,Windows,10.3.0.0,01-08-2026 21:42
+300382,ENG,user22,user22,LAPTOP-22,B99-8188:user22,10.20.161.186,52.115.90.204,Program start,,Windows,10.3.0.0,01-08-2026 21:44
+300383,HR,user23,user23,LAPTOP-23,B96-7211:user23,10.20.162.49,52.45.154.21,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 21:46
+300384,OPS,user24,user24,LAPTOP-24,B95-5090:user24,10.20.167.99,,Program start,,Windows,10.4.1.2,01-08-2026 21:48
+300385,IT,user25,user25,LAPTOP-25,B94-5710:user25,127.0.0.1,,Program start,,Windows,10.3.0.0,01-08-2026 21:50
+300386,OPS,user26,user26,LAPTOP-26,B92-2273:user26,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 21:52
+300387,IT,user27,user27,LAPTOP-27,B93-8902:user27,10.20.165.190,,Program closed,,Windows,10.4.1.2,01-08-2026 21:54
+300388,WORKGROUP,user28,user28,LAPTOP-28,B96-1534:user28,10.20.167.202,,Program start,,Windows,10.4.1.2,01-08-2026 21:56
+300389,FIN,user29,user29,LAPTOP-29,B94-2644:user29,10.20.164.185,,Program closed,,Windows,10.3.0.0,01-08-2026 21:58
+300390,IT,user0,user0,LAPTOP-30,B92-3650:user0,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 22:00
+300391,IT,user1,user1,LAPTOP-31,B97-6695:user1,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.3.0.0,01-08-2026 22:02
+300392,WORKGROUP,user2,user2,LAPTOP-32,B97-4384:user2,10.20.167.107,,Program start,,Windows,10.4.1.2,01-08-2026 22:04
+300393,HR,user3,user3,LAPTOP-33,B93-2768:user3,127.0.0.1,52.135.111.113,Program start,,Windows,10.3.0.0,01-08-2026 22:06
+300394,FIN,user4,user4,LAPTOP-34,B92-6241:user4,10.20.164.165,,Program closed,,Windows,10.4.1.2,01-08-2026 22:08
+300395,WORKGROUP,user5,user5,LAPTOP-35,B94-1780:user5,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 22:10
+300396,HR,user6,user6,LAPTOP-36,B92-9773:user6,10.20.165.244,,Program closed,,Windows,10.4.1.2,01-08-2026 22:12
+300397,FIN,user7,user7,LAPTOP-37,B93-4975:user7,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 22:14
+300398,OPS,user8,user8,LAPTOP-38,B93-1288:user8,10.20.165.135,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 22:16
+300399,FIN,user9,user9,LAPTOP-39,B99-2103:user9,10.20.161.86,52.27.12.160,Program closed,,Windows,10.4.1.2,01-08-2026 22:18
+300400,IT,user10,user10,LAPTOP-00,B97-2976:user10,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 22:20
+300401,FIN,user11,user11,LAPTOP-01,B92-7800:user11,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 22:22
+300402,HR,user12,user12,LAPTOP-02,B91-1442:user12,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 22:24
+300403,IT,user13,user13,LAPTOP-03,B98-7232:user13,127.0.0.1,52.10.228.26,User logon,,Windows,10.3.0.0,01-08-2026 22:26
+300404,HR,user14,user14,LAPTOP-04,B97-8579:user14,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 22:28
+300405,IT,user15,user15,LAPTOP-05,B93-5012:user15,10.20.169.142,52.88.87.219,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 22:30
+300406,OPS,user16,user16,LAPTOP-06,B94-8018:user16,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 22:32
+300407,WORKGROUP,user17,user17,LAPTOP-07,B92-2676:user17,127.0.0.1,52.13.55.49,Program start,,Windows,10.3.0.0,01-08-2026 22:34
+300408,IT,user18,user18,LAPTOP-08,B95-2028:user18,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 22:36
+300409,IT,user19,user19,LAPTOP-09,B96-7235:user19,10.20.163.55,52.20.77.177,Program start,,Windows,10.3.0.0,01-08-2026 22:38
+300410,WORKGROUP,user20,user20,LAPTOP-10,B98-3939:user20,10.20.168.221,52.13.147.134,Program start,,Windows,10.4.1.2,01-08-2026 22:40
+300411,IT,user21,user21,LAPTOP-11,B93-1773:user21,10.20.168.229,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 22:42
+300412,HR,user22,user22,LAPTOP-12,B99-4835:user22,10.20.168.118,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 22:44
+300413,OPS,user23,user23,LAPTOP-13,B92-8356:user23,10.20.163.189,,Program closed,,Windows,10.3.0.0,01-08-2026 22:46
+300414,IT,user24,user24,LAPTOP-14,B99-5059:user24,127.0.0.1,52.29.107.214,Program closed,,Windows,10.4.1.2,01-08-2026 22:48
+300415,OPS,user25,user25,LAPTOP-15,B95-2449:user25,10.20.169.85,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 22:50
+300416,FIN,user26,user26,LAPTOP-16,B97-7634:user26,127.0.0.1,,Program closed,,Windows,10.3.0.0,01-08-2026 22:52
+300417,ENG,user27,user27,LAPTOP-17,B93-9147:user27,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 22:54
+300418,WORKGROUP,user28,user28,LAPTOP-18,B93-2104:user28,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 22:56
+300419,OPS,user29,user29,LAPTOP-19,B99-2506:user29,10.20.165.147,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 22:58
+300420,HR,user0,user0,LAPTOP-20,B96-7354:user0,10.20.169.35,52.35.134.6,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,01-08-2026 23:00
+300421,HR,user1,user1,LAPTOP-21,B95-6633:user1,10.20.161.25,52.48.54.22,Program start,,Windows,10.4.1.2,01-08-2026 23:02
+300422,FIN,user2,user2,LAPTOP-22,B94-2170:user2,10.20.163.42,,Program closed,,Windows,10.4.1.2,01-08-2026 23:04
+300423,IT,user3,user3,LAPTOP-23,B93-7022:user3,10.20.166.19,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 23:06
+300424,HR,user4,user4,LAPTOP-24,B91-4388:user4,10.20.164.135,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,01-08-2026 23:08
+300425,IT,user5,user5,LAPTOP-25,B94-8823:user5,10.20.168.54,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 23:10
+300426,IT,user6,user6,LAPTOP-26,B98-6166:user6,10.20.163.239,,Program closed,,Windows,10.4.1.2,01-08-2026 23:12
+300427,IT,user7,user7,LAPTOP-27,B97-7909:user7,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 23:14
+300428,ENG,user8,user8,LAPTOP-28,B99-5316:user8,10.20.162.105,,Program start,,Windows,10.3.0.0,01-08-2026 23:16
+300429,FIN,user9,user9,LAPTOP-29,B92-9625:user9,127.0.0.1,52.120.131.48,Program closed,,Windows,10.4.1.2,01-08-2026 23:18
+300430,ENG,user10,user10,LAPTOP-30,B98-5256:user10,10.20.162.59,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 23:20
+300431,OPS,user11,user11,LAPTOP-31,B94-6906:user11,127.0.0.1,52.171.195.100,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 23:22
+300432,IT,user12,user12,LAPTOP-32,B91-2810:user12,127.0.0.1,52.24.95.134,Program start,,Windows,10.3.0.0,01-08-2026 23:24
+300433,ENG,user13,user13,LAPTOP-33,B96-9890:user13,10.20.162.147,,Program closed,,Windows,10.3.0.0,01-08-2026 23:26
+300434,HR,user14,user14,LAPTOP-34,B94-5053:user14,10.20.161.204,,User logon,,Windows,10.4.1.2,01-08-2026 23:28
+300435,FIN,user15,user15,LAPTOP-35,B96-2820:user15,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 23:30
+300436,WORKGROUP,user16,user16,LAPTOP-36,B92-7192:user16,10.20.166.94,,Program start,,Windows,10.3.0.0,01-08-2026 23:32
+300437,WORKGROUP,user17,user17,LAPTOP-37,B93-7646:user17,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 23:34
+300438,OPS,user18,user18,LAPTOP-38,B98-9961:user18,10.20.163.138,,Program start,,Windows,10.3.0.0,01-08-2026 23:36
+300439,FIN,user19,user19,LAPTOP-39,B93-1189:user19,127.0.0.1,52.137.167.210,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 23:38
+300440,ENG,user20,user20,LAPTOP-00,B99-9480:user20,127.0.0.1,52.47.88.51,Program closed,,Windows,10.4.1.2,01-08-2026 23:40
+300441,WORKGROUP,user21,user21,LAPTOP-01,B94-1164:user21,10.20.165.193,,Program closed,,Windows,10.4.1.2,01-08-2026 23:42
+300442,IT,user22,user22,LAPTOP-02,B93-9272:user22,10.20.163.66,,Program closed,,Windows,10.3.0.0,01-08-2026 23:44
+300443,OPS,user23,user23,LAPTOP-03,B96-2034:user23,10.20.161.188,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 23:46
+300444,HR,user24,user24,LAPTOP-04,B97-3336:user24,10.20.163.174,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 23:48
+300445,ENG,user25,user25,LAPTOP-05,B94-7203:user25,127.0.0.1,,Program closed,,Windows,10.4.1.2,01-08-2026 23:50
+300446,OPS,user26,user26,LAPTOP-06,B95-8931:user26,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,01-08-2026 23:52
+300447,OPS,user27,user27,LAPTOP-07,B96-7414:user27,127.0.0.1,,Program start,,Windows,10.4.1.2,01-08-2026 23:54
+300448,HR,user28,user28,LAPTOP-08,B96-8389:user28,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,01-08-2026 23:56
+300449,IT,user29,user29,LAPTOP-09,B91-6261:user29,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,01-08-2026 23:58
+300450,FIN,user0,user0,LAPTOP-10,B95-3623:user0,127.0.0.1,52.118.240.241,Program start,,Windows,10.3.0.0,02-08-2026 00:00
+300451,ENG,user1,user1,LAPTOP-11,B96-1076:user1,127.0.0.1,52.159.142.54,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 00:02
+300452,FIN,user2,user2,LAPTOP-12,B95-2555:user2,10.20.164.11,52.41.146.250,Program closed,,Windows,10.4.1.2,02-08-2026 00:04
+300453,OPS,user3,user3,LAPTOP-13,B92-6734:user3,127.0.0.1,52.59.153.167,Program start,,Windows,10.3.0.0,02-08-2026 00:06
+300454,OPS,user4,user4,LAPTOP-14,B97-8954:user4,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 00:08
+300455,FIN,user5,user5,LAPTOP-15,B99-2928:user5,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 00:10
+300456,HR,user6,user6,LAPTOP-16,B93-8438:user6,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 00:12
+300457,ENG,user7,user7,LAPTOP-17,B94-2769:user7,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 00:14
+300458,FIN,user8,user8,LAPTOP-18,B96-5382:user8,10.20.161.36,52.131.191.41,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 00:16
+300459,IT,user9,user9,LAPTOP-19,B98-3945:user9,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 00:18
+300460,IT,user10,user10,LAPTOP-20,B94-2307:user10,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 00:20
+300461,FIN,user11,user11,LAPTOP-21,B93-7571:user11,10.20.162.115,52.170.108.227,Program closed,,Windows,10.3.0.0,02-08-2026 00:22
+300462,IT,user12,user12,LAPTOP-22,B92-2092:user12,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 00:24
+300463,FIN,user13,user13,LAPTOP-23,B99-6392:user13,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 00:26
+300464,ENG,user14,user14,LAPTOP-24,B92-2743:user14,10.20.163.207,52.199.182.184,Program start,,Windows,10.4.1.2,02-08-2026 00:28
+300465,ENG,user15,user15,LAPTOP-25,B92-8697:user15,10.20.163.207,52.21.207.166,Program closed,,Windows,10.4.1.2,02-08-2026 00:30
+300466,FIN,user16,user16,LAPTOP-26,B98-9479:user16,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 00:32
+300467,WORKGROUP,user17,user17,LAPTOP-27,B91-4013:user17,127.0.0.1,52.175.15.4,Program closed,,Windows,10.3.0.0,02-08-2026 00:34
+300468,FIN,user18,user18,LAPTOP-28,B92-6717:user18,10.20.161.143,,Program start,,Windows,10.4.1.2,02-08-2026 00:36
+300469,OPS,user19,user19,LAPTOP-29,B99-7920:user19,127.0.0.1,52.98.111.90,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 00:38
+300470,WORKGROUP,user20,user20,LAPTOP-30,B99-5944:user20,10.20.165.57,52.106.57.215,Program start,,Windows,10.4.1.2,02-08-2026 00:40
+300471,FIN,user21,user21,LAPTOP-31,B99-3860:user21,10.20.163.152,,Program closed,,Windows,10.4.1.2,02-08-2026 00:42
+300472,OPS,user22,user22,LAPTOP-32,B96-5222:user22,10.20.169.187,,Program closed,,Windows,10.3.0.0,02-08-2026 00:44
+300473,ENG,user23,user23,LAPTOP-33,B99-6344:user23,10.20.165.134,,Program closed,,Windows,10.4.1.2,02-08-2026 00:46
+300474,ENG,user24,user24,LAPTOP-34,B99-3464:user24,127.0.0.1,52.198.128.201,User logon,,Windows,10.3.0.0,02-08-2026 00:48
+300475,IT,user25,user25,LAPTOP-35,B92-6008:user25,10.20.168.149,52.97.128.65,Program start,,Windows,10.3.0.0,02-08-2026 00:50
+300476,IT,user26,user26,LAPTOP-36,B95-8215:user26,10.20.161.114,,Program start,,Windows,10.3.0.0,02-08-2026 00:52
+300477,FIN,user27,user27,LAPTOP-37,B97-6003:user27,10.20.161.76,52.45.244.223,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 00:54
+300478,HR,user28,user28,LAPTOP-38,B99-3690:user28,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 00:56
+300479,ENG,user29,user29,LAPTOP-39,B98-1088:user29,127.0.0.1,52.57.139.215,Program closed,,Windows,10.4.1.2,02-08-2026 00:58
+300480,FIN,user0,user0,LAPTOP-00,B97-2786:user0,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 01:00
+300481,ENG,user1,user1,LAPTOP-01,B97-2743:user1,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 01:02
+300482,WORKGROUP,user2,user2,LAPTOP-02,B98-8277:user2,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 01:04
+300483,OPS,user3,user3,LAPTOP-03,B93-4836:user3,10.20.166.161,,Program start,,Windows,10.4.1.2,02-08-2026 01:06
+300484,HR,user4,user4,LAPTOP-04,B99-4927:user4,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 01:08
+300485,FIN,user5,user5,LAPTOP-05,B94-9924:user5,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 01:10
+300486,OPS,user6,user6,LAPTOP-06,B98-9387:user6,10.20.162.206,52.156.154.246,Program start,,Windows,10.4.1.2,02-08-2026 01:12
+300487,OPS,user7,user7,LAPTOP-07,B93-8307:user7,10.20.165.141,52.42.234.129,User logon,,Windows,10.3.0.0,02-08-2026 01:14
+300488,HR,user8,user8,LAPTOP-08,B96-3730:user8,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 01:16
+300489,OPS,user9,user9,LAPTOP-09,B99-7119:user9,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 01:18
+300490,ENG,user10,user10,LAPTOP-10,B92-4870:user10,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 01:20
+300491,FIN,user11,user11,LAPTOP-11,B91-5416:user11,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 01:22
+300492,OPS,user12,user12,LAPTOP-12,B96-2474:user12,10.20.162.101,,Program start,,Windows,10.4.1.2,02-08-2026 01:24
+300493,HR,user13,user13,LAPTOP-13,B94-1023:user13,10.20.168.76,,Program closed,,Windows,10.4.1.2,02-08-2026 01:26
+300494,FIN,user14,user14,LAPTOP-14,B98-3126:user14,10.20.163.91,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 01:28
+300495,ENG,user15,user15,LAPTOP-15,B95-3726:user15,127.0.0.1,52.155.104.87,Program closed,,Windows,10.4.1.2,02-08-2026 01:30
+300496,FIN,user16,user16,LAPTOP-16,B92-1924:user16,10.20.162.124,,User logon,,Windows,10.3.0.0,02-08-2026 01:32
+300497,OPS,user17,user17,LAPTOP-17,B95-5992:user17,127.0.0.1,52.128.244.184,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 01:34
+300498,HR,user18,user18,LAPTOP-18,B97-5949:user18,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 01:36
+300499,WORKGROUP,user19,user19,LAPTOP-19,B95-5801:user19,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 01:38
+300500,OPS,user20,user20,LAPTOP-20,B97-9941:user20,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 01:40
+300501,OPS,user21,user21,LAPTOP-21,B97-1943:user21,127.0.0.1,52.73.192.171,User logon,,Windows,10.3.0.0,02-08-2026 01:42
+300502,ENG,user22,user22,LAPTOP-22,B96-6013:user22,10.20.169.124,52.159.237.139,Program start,,Windows,10.4.1.2,02-08-2026 01:44
+300503,ENG,user23,user23,LAPTOP-23,B93-2260:user23,127.0.0.1,52.32.47.39,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 01:46
+300504,ENG,user24,user24,LAPTOP-24,B91-5685:user24,10.20.168.81,,User logon,,Windows,10.4.1.2,02-08-2026 01:48
+300505,HR,user25,user25,LAPTOP-25,B92-9382:user25,10.20.162.134,52.21.68.19,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 01:50
+300506,HR,user26,user26,LAPTOP-26,B92-5564:user26,10.20.162.22,,Program closed,,Windows,10.3.0.0,02-08-2026 01:52
+300507,WORKGROUP,user27,user27,LAPTOP-27,B99-7176:user27,127.0.0.1,52.18.9.63,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 01:54
+300508,HR,user28,user28,LAPTOP-28,B95-5897:user28,10.20.162.163,,Program start,,Windows,10.3.0.0,02-08-2026 01:56
+300509,IT,user29,user29,LAPTOP-29,B96-5011:user29,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 01:58
+300510,WORKGROUP,user0,user0,LAPTOP-30,B92-3229:user0,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 02:00
+300511,OPS,user1,user1,LAPTOP-31,B95-7856:user1,10.20.167.34,52.164.191.105,Program closed,,Windows,10.4.1.2,02-08-2026 02:02
+300512,OPS,user2,user2,LAPTOP-32,B94-1231:user2,127.0.0.1,52.19.28.183,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 02:04
+300513,IT,user3,user3,LAPTOP-33,B95-4401:user3,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 02:06
+300514,IT,user4,user4,LAPTOP-34,B99-5158:user4,10.20.162.118,,Program start,,Windows,10.4.1.2,02-08-2026 02:08
+300515,ENG,user5,user5,LAPTOP-35,B99-1572:user5,127.0.0.1,52.98.167.60,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 02:10
+300516,HR,user6,user6,LAPTOP-36,B91-9892:user6,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 02:12
+300517,WORKGROUP,user7,user7,LAPTOP-37,B99-8718:user7,10.20.169.206,,Program start,,Windows,10.4.1.2,02-08-2026 02:14
+300518,OPS,user8,user8,LAPTOP-38,B96-1600:user8,10.20.168.119,,User logon,,Windows,10.4.1.2,02-08-2026 02:16
+300519,HR,user9,user9,LAPTOP-39,B94-9948:user9,10.20.161.86,,Program start,,Windows,10.4.1.2,02-08-2026 02:18
+300520,OPS,user10,user10,LAPTOP-00,B99-2078:user10,10.20.169.54,,Program start,,Windows,10.4.1.2,02-08-2026 02:20
+300521,IT,user11,user11,LAPTOP-01,B91-6035:user11,127.0.0.1,52.192.149.81,Program closed,,Windows,10.3.0.0,02-08-2026 02:22
+300522,OPS,user12,user12,LAPTOP-02,B96-1876:user12,10.20.164.141,52.153.145.155,Program closed,,Windows,10.4.1.2,02-08-2026 02:24
+300523,OPS,user13,user13,LAPTOP-03,B92-1318:user13,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 02:26
+300524,FIN,user14,user14,LAPTOP-04,B91-2720:user14,10.20.164.144,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 02:28
+300525,ENG,user15,user15,LAPTOP-05,B98-1596:user15,10.20.162.242,52.183.204.173,Program closed,,Windows,10.4.1.2,02-08-2026 02:30
+300526,OPS,user16,user16,LAPTOP-06,B93-4952:user16,10.20.168.198,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 02:32
+300527,ENG,user17,user17,LAPTOP-07,B94-7996:user17,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 02:34
+300528,OPS,user18,user18,LAPTOP-08,B99-4007:user18,127.0.0.1,52.49.70.163,Program start,,Windows,10.4.1.2,02-08-2026 02:36
+300529,WORKGROUP,user19,user19,LAPTOP-09,B98-6552:user19,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 02:38
+300530,WORKGROUP,user20,user20,LAPTOP-10,B95-4975:user20,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 02:40
+300531,IT,user21,user21,LAPTOP-11,B93-7812:user21,10.20.162.188,,Program closed,,Windows,10.4.1.2,02-08-2026 02:42
+300532,ENG,user22,user22,LAPTOP-12,B95-4504:user22,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 02:44
+300533,HR,user23,user23,LAPTOP-13,B99-7879:user23,10.20.164.123,52.104.216.229,Program start,,Windows,10.4.1.2,02-08-2026 02:46
+300534,IT,user24,user24,LAPTOP-14,B92-8847:user24,10.20.165.122,,Program start,,Windows,10.4.1.2,02-08-2026 02:48
+300535,HR,user25,user25,LAPTOP-15,B95-1531:user25,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 02:50
+300536,IT,user26,user26,LAPTOP-16,B91-2001:user26,10.20.168.84,,Program start,,Windows,10.4.1.2,02-08-2026 02:52
+300537,WORKGROUP,user27,user27,LAPTOP-17,B98-5922:user27,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 02:54
+300538,IT,user28,user28,LAPTOP-18,B94-3306:user28,10.20.169.167,,Program closed,,Windows,10.3.0.0,02-08-2026 02:56
+300539,ENG,user29,user29,LAPTOP-19,B95-7027:user29,10.20.169.63,,Program start,,Windows,10.3.0.0,02-08-2026 02:58
+300540,WORKGROUP,user0,user0,LAPTOP-20,B98-8321:user0,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 03:00
+300541,IT,user1,user1,LAPTOP-21,B95-6272:user1,127.0.0.1,52.95.174.198,Program closed,,Windows,10.4.1.2,02-08-2026 03:02
+300542,OPS,user2,user2,LAPTOP-22,B92-7144:user2,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 03:04
+300543,IT,user3,user3,LAPTOP-23,B99-3309:user3,10.20.164.116,,Program closed,,Windows,10.4.1.2,02-08-2026 03:06
+300544,ENG,user4,user4,LAPTOP-24,B96-9433:user4,10.20.166.30,,Program closed,,Windows,10.4.1.2,02-08-2026 03:08
+300545,FIN,user5,user5,LAPTOP-25,B96-7244:user5,10.20.165.210,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 03:10
+300546,IT,user6,user6,LAPTOP-26,B99-2769:user6,10.20.164.100,,Program closed,,Windows,10.4.1.2,02-08-2026 03:12
+300547,WORKGROUP,user7,user7,LAPTOP-27,B97-6959:user7,10.20.162.203,,Program start,,Windows,10.4.1.2,02-08-2026 03:14
+300548,OPS,user8,user8,LAPTOP-28,B96-7793:user8,127.0.0.1,52.53.244.253,Program start,,Windows,10.3.0.0,02-08-2026 03:16
+300549,WORKGROUP,user9,user9,LAPTOP-29,B96-4856:user9,10.20.169.175,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 03:18
+300550,OPS,user10,user10,LAPTOP-30,B94-3299:user10,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 03:20
+300551,ENG,user11,user11,LAPTOP-31,B96-6534:user11,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 03:22
+300552,ENG,user12,user12,LAPTOP-32,B93-5721:user12,10.20.167.81,,Program closed,,Windows,10.4.1.2,02-08-2026 03:24
+300553,IT,user13,user13,LAPTOP-33,B94-7806:user13,10.20.165.29,,Program closed,,Windows,10.3.0.0,02-08-2026 03:26
+300554,OPS,user14,user14,LAPTOP-34,B99-2712:user14,10.20.161.72,,Program closed,,Windows,10.4.1.2,02-08-2026 03:28
+300555,HR,user15,user15,LAPTOP-35,B96-4664:user15,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 03:30
+300556,FIN,user16,user16,LAPTOP-36,B93-8993:user16,10.20.161.152,,Program start,,Windows,10.4.1.2,02-08-2026 03:32
+300557,WORKGROUP,user17,user17,LAPTOP-37,B95-5000:user17,10.20.169.71,,Program start,,Windows,10.4.1.2,02-08-2026 03:34
+300558,ENG,user18,user18,LAPTOP-38,B97-2472:user18,127.0.0.1,52.179.233.236,Program closed,,Windows,10.3.0.0,02-08-2026 03:36
+300559,OPS,user19,user19,LAPTOP-39,B94-6176:user19,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 03:38
+300560,HR,user20,user20,LAPTOP-00,B91-4538:user20,127.0.0.1,52.81.7.199,Program start,,Windows,10.4.1.2,02-08-2026 03:40
+300561,IT,user21,user21,LAPTOP-01,B91-1358:user21,127.0.0.1,52.51.55.43,Program start,,Windows,10.4.1.2,02-08-2026 03:42
+300562,OPS,user22,user22,LAPTOP-02,B91-8308:user22,127.0.0.1,52.44.218.43,Program start,,Windows,10.3.0.0,02-08-2026 03:44
+300563,IT,user23,user23,LAPTOP-03,B98-3413:user23,10.20.161.171,,Program closed,,Windows,10.4.1.2,02-08-2026 03:46
+300564,WORKGROUP,user24,user24,LAPTOP-04,B97-1503:user24,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 03:48
+300565,IT,user25,user25,LAPTOP-05,B99-5930:user25,10.20.161.40,,Program start,,Windows,10.3.0.0,02-08-2026 03:50
+300566,FIN,user26,user26,LAPTOP-06,B95-3527:user26,10.20.167.35,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 03:52
+300567,IT,user27,user27,LAPTOP-07,B98-4681:user27,127.0.0.1,52.100.79.22,Program start,,Windows,10.4.1.2,02-08-2026 03:54
+300568,WORKGROUP,user28,user28,LAPTOP-08,B97-2648:user28,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 03:56
+300569,HR,user29,user29,LAPTOP-09,B93-6873:user29,10.20.164.220,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 03:58
+300570,IT,user0,user0,LAPTOP-10,B92-3917:user0,10.20.162.238,,Program closed,,Windows,10.4.1.2,02-08-2026 04:00
+300571,HR,user1,user1,LAPTOP-11,B98-8451:user1,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 04:02
+300572,WORKGROUP,user2,user2,LAPTOP-12,B92-1838:user2,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 04:04
+300573,FIN,user3,user3,LAPTOP-13,B91-5888:user3,10.20.163.99,,User logon,changed SWM: Empty policy,Windows,10.3.0.0,02-08-2026 04:06
+300574,OPS,user4,user4,LAPTOP-14,B99-2457:user4,10.20.162.118,52.33.34.246,Program closed,,Windows,10.3.0.0,02-08-2026 04:08
+300575,HR,user5,user5,LAPTOP-15,B96-7959:user5,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 04:10
+300576,ENG,user6,user6,LAPTOP-16,B99-3127:user6,10.20.168.85,,Program start,,Windows,10.3.0.0,02-08-2026 04:12
+300577,ENG,user7,user7,LAPTOP-17,B97-4633:user7,10.20.167.37,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 04:14
+300578,OPS,user8,user8,LAPTOP-18,B92-2129:user8,127.0.0.1,52.145.130.165,Program closed,,Windows,10.4.1.2,02-08-2026 04:16
+300579,HR,user9,user9,LAPTOP-19,B94-3291:user9,10.20.166.10,,Program start,,Windows,10.4.1.2,02-08-2026 04:18
+300580,ENG,user10,user10,LAPTOP-20,B98-8560:user10,10.20.161.29,,Program closed,,Windows,10.3.0.0,02-08-2026 04:20
+300581,HR,user11,user11,LAPTOP-21,B98-2781:user11,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 04:22
+300582,IT,user12,user12,LAPTOP-22,B98-3578:user12,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 04:24
+300583,WORKGROUP,user13,user13,LAPTOP-23,B93-1374:user13,10.20.168.243,52.187.133.85,Program start,,Windows,10.4.1.2,02-08-2026 04:26
+300584,WORKGROUP,user14,user14,LAPTOP-24,B98-6475:user14,10.20.163.37,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 04:28
+300585,FIN,user15,user15,LAPTOP-25,B95-4623:user15,10.20.166.161,52.112.211.214,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 04:30
+300586,FIN,user16,user16,LAPTOP-26,B96-1782:user16,10.20.162.197,,Program start,,Windows,10.3.0.0,02-08-2026 04:32
+300587,OPS,user17,user17,LAPTOP-27,B93-8273:user17,10.20.162.64,,Program start,,Windows,10.4.1.2,02-08-2026 04:34
+300588,OPS,user18,user18,LAPTOP-28,B99-4156:user18,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 04:36
+300589,HR,user19,user19,LAPTOP-29,B97-1878:user19,127.0.0.1,52.81.10.4,Program start,,Windows,10.4.1.2,02-08-2026 04:38
+300590,IT,user20,user20,LAPTOP-30,B93-5524:user20,127.0.0.1,52.111.7.116,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 04:40
+300591,WORKGROUP,user21,user21,LAPTOP-31,B91-5346:user21,10.20.162.241,,Program closed,,Windows,10.3.0.0,02-08-2026 04:42
+300592,OPS,user22,user22,LAPTOP-32,B97-7059:user22,10.20.161.81,,User logon,,Windows,10.4.1.2,02-08-2026 04:44
+300593,HR,user23,user23,LAPTOP-33,B91-3049:user23,10.20.168.68,,Program closed,,Windows,10.3.0.0,02-08-2026 04:46
+300594,OPS,user24,user24,LAPTOP-34,B91-8321:user24,10.20.163.67,52.150.133.92,User logon,,Windows,10.4.1.2,02-08-2026 04:48
+300595,ENG,user25,user25,LAPTOP-35,B94-3841:user25,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 04:50
+300596,ENG,user26,user26,LAPTOP-36,B98-8571:user26,10.20.165.197,,Program closed,,Windows,10.4.1.2,02-08-2026 04:52
+300597,WORKGROUP,user27,user27,LAPTOP-37,B95-6541:user27,10.20.168.26,,Program closed,,Windows,10.3.0.0,02-08-2026 04:54
+300598,FIN,user28,user28,LAPTOP-38,B92-7273:user28,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 04:56
+300599,IT,user29,user29,LAPTOP-39,B97-4968:user29,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 04:58
+300600,WORKGROUP,user0,user0,LAPTOP-00,B92-6813:user0,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 05:00
+300601,WORKGROUP,user1,user1,LAPTOP-01,B93-1897:user1,127.0.0.1,52.12.132.150,Program closed,,Windows,10.3.0.0,02-08-2026 05:02
+300602,HR,user2,user2,LAPTOP-02,B92-2154:user2,10.20.165.204,,User logon,,Windows,10.4.1.2,02-08-2026 05:04
+300603,WORKGROUP,user3,user3,LAPTOP-03,B99-7227:user3,10.20.162.108,52.130.147.104,User logon,,Windows,10.3.0.0,02-08-2026 05:06
+300604,OPS,user4,user4,LAPTOP-04,B94-3986:user4,10.20.161.168,52.99.179.133,Program start,,Windows,10.3.0.0,02-08-2026 05:08
+300605,OPS,user5,user5,LAPTOP-05,B91-2718:user5,10.20.161.233,,Program start,,Windows,10.3.0.0,02-08-2026 05:10
+300606,ENG,user6,user6,LAPTOP-06,B94-1688:user6,10.20.165.71,,Program start,,Windows,10.4.1.2,02-08-2026 05:12
+300607,HR,user7,user7,LAPTOP-07,B92-6190:user7,10.20.166.47,,Program start,,Windows,10.4.1.2,02-08-2026 05:14
+300608,FIN,user8,user8,LAPTOP-08,B99-3674:user8,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 05:16
+300609,OPS,user9,user9,LAPTOP-09,B93-8959:user9,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 05:18
+300610,HR,user10,user10,LAPTOP-10,B93-9878:user10,10.20.161.194,52.90.150.179,User logon,changed SWM: Empty policy,Windows,10.3.0.0,02-08-2026 05:20
+300611,IT,user11,user11,LAPTOP-11,B94-2393:user11,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 05:22
+300612,FIN,user12,user12,LAPTOP-12,B99-2762:user12,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 05:24
+300613,OPS,user13,user13,LAPTOP-13,B92-8555:user13,127.0.0.1,52.161.73.108,Program closed,,Windows,10.4.1.2,02-08-2026 05:26
+300614,OPS,user14,user14,LAPTOP-14,B94-9217:user14,10.20.168.96,,Program start,,Windows,10.4.1.2,02-08-2026 05:28
+300615,WORKGROUP,user15,user15,LAPTOP-15,B91-5799:user15,10.20.168.170,,Program closed,,Windows,10.4.1.2,02-08-2026 05:30
+300616,ENG,user16,user16,LAPTOP-16,B93-4728:user16,127.0.0.1,,User logon,,Windows,10.4.1.2,02-08-2026 05:32
+300617,WORKGROUP,user17,user17,LAPTOP-17,B97-6304:user17,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 05:34
+300618,HR,user18,user18,LAPTOP-18,B92-5746:user18,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 05:36
+300619,IT,user19,user19,LAPTOP-19,B99-1551:user19,10.20.169.35,52.199.125.166,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 05:38
+300620,WORKGROUP,user20,user20,LAPTOP-20,B99-4174:user20,10.20.162.177,52.185.49.102,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 05:40
+300621,OPS,user21,user21,LAPTOP-21,B96-2217:user21,10.20.161.84,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 05:42
+300622,HR,user22,user22,LAPTOP-22,B93-7461:user22,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 05:44
+300623,HR,user23,user23,LAPTOP-23,B94-3047:user23,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 05:46
+300624,HR,user24,user24,LAPTOP-24,B91-3376:user24,10.20.162.232,,Program start,,Windows,10.3.0.0,02-08-2026 05:48
+300625,WORKGROUP,user25,user25,LAPTOP-25,B96-7295:user25,127.0.0.1,52.38.230.202,Program closed,,Windows,10.3.0.0,02-08-2026 05:50
+300626,ENG,user26,user26,LAPTOP-26,B96-3873:user26,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 05:52
+300627,IT,user27,user27,LAPTOP-27,B93-1182:user27,10.20.166.228,,Program closed,,Windows,10.3.0.0,02-08-2026 05:54
+300628,ENG,user28,user28,LAPTOP-28,B99-1164:user28,127.0.0.1,52.13.46.12,Program closed,,Windows,10.3.0.0,02-08-2026 05:56
+300629,IT,user29,user29,LAPTOP-29,B99-1175:user29,127.0.0.1,52.44.196.20,Program closed,,Windows,10.3.0.0,02-08-2026 05:58
+300630,WORKGROUP,user0,user0,LAPTOP-30,B99-1520:user0,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 06:00
+300631,ENG,user1,user1,LAPTOP-31,B91-5171:user1,10.20.161.228,52.158.40.217,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 06:02
+300632,HR,user2,user2,LAPTOP-32,B97-7161:user2,10.20.162.62,,Program start,,Windows,10.3.0.0,02-08-2026 06:04
+300633,ENG,user3,user3,LAPTOP-33,B93-1976:user3,10.20.165.211,,Program start,,Windows,10.3.0.0,02-08-2026 06:06
+300634,FIN,user4,user4,LAPTOP-34,B99-7962:user4,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 06:08
+300635,FIN,user5,user5,LAPTOP-35,B91-1496:user5,10.20.166.60,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 06:10
+300636,ENG,user6,user6,LAPTOP-36,B94-6667:user6,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 06:12
+300637,ENG,user7,user7,LAPTOP-37,B96-9956:user7,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 06:14
+300638,OPS,user8,user8,LAPTOP-38,B98-5171:user8,10.20.162.18,,Program start,,Windows,10.4.1.2,02-08-2026 06:16
+300639,FIN,user9,user9,LAPTOP-39,B96-7903:user9,10.20.164.181,,Program closed,,Windows,10.4.1.2,02-08-2026 06:18
+300640,OPS,user10,user10,LAPTOP-00,B96-2025:user10,10.20.161.237,,Program start,,Windows,10.3.0.0,02-08-2026 06:20
+300641,WORKGROUP,user11,user11,LAPTOP-01,B96-6040:user11,127.0.0.1,52.80.62.173,Program start,,Windows,10.4.1.2,02-08-2026 06:22
+300642,WORKGROUP,user12,user12,LAPTOP-02,B94-4453:user12,10.20.163.168,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 06:24
+300643,WORKGROUP,user13,user13,LAPTOP-03,B95-4659:user13,10.20.164.60,,Program start,,Windows,10.4.1.2,02-08-2026 06:26
+300644,ENG,user14,user14,LAPTOP-04,B94-9892:user14,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 06:28
+300645,OPS,user15,user15,LAPTOP-05,B99-2669:user15,10.20.163.66,,Program start,,Windows,10.3.0.0,02-08-2026 06:30
+300646,WORKGROUP,user16,user16,LAPTOP-06,B96-5677:user16,10.20.165.236,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 06:32
+300647,WORKGROUP,user17,user17,LAPTOP-07,B96-3581:user17,127.0.0.1,52.61.185.79,Program closed,,Windows,10.3.0.0,02-08-2026 06:34
+300648,ENG,user18,user18,LAPTOP-08,B98-1603:user18,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 06:36
+300649,FIN,user19,user19,LAPTOP-09,B96-4488:user19,10.20.168.50,,Program start,,Windows,10.3.0.0,02-08-2026 06:38
+300650,IT,user20,user20,LAPTOP-10,B95-7563:user20,127.0.0.1,52.138.239.228,Program closed,,Windows,10.4.1.2,02-08-2026 06:40
+300651,IT,user21,user21,LAPTOP-11,B97-9048:user21,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 06:42
+300652,WORKGROUP,user22,user22,LAPTOP-12,B99-1364:user22,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 06:44
+300653,HR,user23,user23,LAPTOP-13,B96-4431:user23,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 06:46
+300654,WORKGROUP,user24,user24,LAPTOP-14,B91-3473:user24,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 06:48
+300655,OPS,user25,user25,LAPTOP-15,B95-2483:user25,10.20.162.174,52.181.151.64,Program start,,Windows,10.3.0.0,02-08-2026 06:50
+300656,ENG,user26,user26,LAPTOP-16,B95-7198:user26,10.20.161.166,,Program closed,,Windows,10.4.1.2,02-08-2026 06:52
+300657,FIN,user27,user27,LAPTOP-17,B95-9063:user27,127.0.0.1,52.54.38.94,Program closed,,Windows,10.4.1.2,02-08-2026 06:54
+300658,WORKGROUP,user28,user28,LAPTOP-18,B95-6920:user28,10.20.169.248,,Program closed,,Windows,10.4.1.2,02-08-2026 06:56
+300659,OPS,user29,user29,LAPTOP-19,B91-9979:user29,10.20.169.190,,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 06:58
+300660,IT,user0,user0,LAPTOP-20,B95-4519:user0,10.20.162.202,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 07:00
+300661,OPS,user1,user1,LAPTOP-21,B94-5707:user1,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 07:02
+300662,IT,user2,user2,LAPTOP-22,B99-4311:user2,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 07:04
+300663,FIN,user3,user3,LAPTOP-23,B91-9760:user3,10.20.163.82,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 07:06
+300664,FIN,user4,user4,LAPTOP-24,B96-6697:user4,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 07:08
+300665,HR,user5,user5,LAPTOP-25,B91-3351:user5,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 07:10
+300666,OPS,user6,user6,LAPTOP-26,B95-6789:user6,127.0.0.1,52.191.35.195,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 07:12
+300667,FIN,user7,user7,LAPTOP-27,B92-6491:user7,10.20.167.32,,Program start,,Windows,10.4.1.2,02-08-2026 07:14
+300668,HR,user8,user8,LAPTOP-28,B95-9385:user8,10.20.162.120,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 07:16
+300669,IT,user9,user9,LAPTOP-29,B97-3259:user9,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 07:18
+300670,WORKGROUP,user10,user10,LAPTOP-30,B91-6831:user10,10.20.168.124,,Program closed,,Windows,10.4.1.2,02-08-2026 07:20
+300671,FIN,user11,user11,LAPTOP-31,B95-2256:user11,10.20.166.140,52.39.250.215,Program start,,Windows,10.4.1.2,02-08-2026 07:22
+300672,HR,user12,user12,LAPTOP-32,B98-5014:user12,10.20.167.126,52.43.100.102,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 07:24
+300673,WORKGROUP,user13,user13,LAPTOP-33,B92-2727:user13,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 07:26
+300674,FIN,user14,user14,LAPTOP-34,B94-8304:user14,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 07:28
+300675,ENG,user15,user15,LAPTOP-35,B95-6100:user15,10.20.168.211,,Program start,,Windows,10.4.1.2,02-08-2026 07:30
+300676,WORKGROUP,user16,user16,LAPTOP-36,B92-5087:user16,10.20.168.240,,Program start,,Windows,10.3.0.0,02-08-2026 07:32
+300677,HR,user17,user17,LAPTOP-37,B93-9474:user17,10.20.163.57,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 07:34
+300678,ENG,user18,user18,LAPTOP-38,B94-8310:user18,10.20.165.163,,Program start,,Windows,10.4.1.2,02-08-2026 07:36
+300679,HR,user19,user19,LAPTOP-39,B92-4630:user19,10.20.162.187,52.104.190.237,Program closed,,Windows,10.4.1.2,02-08-2026 07:38
+300680,ENG,user20,user20,LAPTOP-00,B98-8521:user20,127.0.0.1,52.76.58.188,Program start,,Windows,10.3.0.0,02-08-2026 07:40
+300681,HR,user21,user21,LAPTOP-01,B95-8223:user21,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 07:42
+300682,FIN,user22,user22,LAPTOP-02,B97-7239:user22,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 07:44
+300683,FIN,user23,user23,LAPTOP-03,B94-7118:user23,10.20.167.43,,Program start,,Windows,10.4.1.2,02-08-2026 07:46
+300684,HR,user24,user24,LAPTOP-04,B99-8318:user24,127.0.0.1,52.133.22.118,Program closed,,Windows,10.4.1.2,02-08-2026 07:48
+300685,HR,user25,user25,LAPTOP-05,B94-5612:user25,10.20.167.228,,Program closed,,Windows,10.4.1.2,02-08-2026 07:50
+300686,WORKGROUP,user26,user26,LAPTOP-06,B99-6022:user26,10.20.161.234,,Program start,,Windows,10.4.1.2,02-08-2026 07:52
+300687,OPS,user27,user27,LAPTOP-07,B97-2699:user27,127.0.0.1,52.176.98.206,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 07:54
+300688,OPS,user28,user28,LAPTOP-08,B98-8125:user28,10.20.165.245,,Program start,,Windows,10.3.0.0,02-08-2026 07:56
+300689,IT,user29,user29,LAPTOP-09,B96-6371:user29,10.20.165.145,,Program start,,Windows,10.3.0.0,02-08-2026 07:58
+300690,WORKGROUP,user0,user0,LAPTOP-10,B91-6528:user0,127.0.0.1,52.80.97.230,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 08:00
+300691,WORKGROUP,user1,user1,LAPTOP-11,B92-7975:user1,10.20.164.98,,Program start,,Windows,10.4.1.2,02-08-2026 08:02
+300692,OPS,user2,user2,LAPTOP-12,B94-2650:user2,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 08:04
+300693,IT,user3,user3,LAPTOP-13,B99-9719:user3,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 08:06
+300694,OPS,user4,user4,LAPTOP-14,B93-9010:user4,10.20.169.43,,Program closed,,Windows,10.3.0.0,02-08-2026 08:08
+300695,IT,user5,user5,LAPTOP-15,B99-1552:user5,10.20.168.46,,User logon,changed SWM: Empty policy,Windows,10.3.0.0,02-08-2026 08:10
+300696,FIN,user6,user6,LAPTOP-16,B91-7049:user6,10.20.165.97,52.187.72.135,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 08:12
+300697,WORKGROUP,user7,user7,LAPTOP-17,B94-5772:user7,10.20.164.70,,Program start,,Windows,10.3.0.0,02-08-2026 08:14
+300698,IT,user8,user8,LAPTOP-18,B95-4801:user8,10.20.162.239,,Program start,,Windows,10.3.0.0,02-08-2026 08:16
+300699,OPS,user9,user9,LAPTOP-19,B91-5874:user9,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 08:18
+300700,FIN,user10,user10,LAPTOP-20,B91-8492:user10,10.20.162.178,52.175.143.103,Program closed,,Windows,10.3.0.0,02-08-2026 08:20
+300701,WORKGROUP,user11,user11,LAPTOP-21,B98-7766:user11,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 08:22
+300702,FIN,user12,user12,LAPTOP-22,B96-5764:user12,10.20.169.28,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 08:24
+300703,ENG,user13,user13,LAPTOP-23,B95-5022:user13,127.0.0.1,,User logon,,Windows,10.3.0.0,02-08-2026 08:26
+300704,HR,user14,user14,LAPTOP-24,B92-6436:user14,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 08:28
+300705,FIN,user15,user15,LAPTOP-25,B93-3388:user15,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 08:30
+300706,FIN,user16,user16,LAPTOP-26,B94-5631:user16,127.0.0.1,52.149.145.24,Program closed,,Windows,10.3.0.0,02-08-2026 08:32
+300707,HR,user17,user17,LAPTOP-27,B94-8514:user17,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 08:34
+300708,WORKGROUP,user18,user18,LAPTOP-28,B97-3344:user18,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 08:36
+300709,OPS,user19,user19,LAPTOP-29,B91-7812:user19,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 08:38
+300710,FIN,user20,user20,LAPTOP-30,B99-7883:user20,127.0.0.1,52.135.67.253,Program start,,Windows,10.3.0.0,02-08-2026 08:40
+300711,HR,user21,user21,LAPTOP-31,B92-8416:user21,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 08:42
+300712,OPS,user22,user22,LAPTOP-32,B97-6443:user22,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 08:44
+300713,ENG,user23,user23,LAPTOP-33,B91-7406:user23,10.20.162.77,,Program start,,Windows,10.3.0.0,02-08-2026 08:46
+300714,IT,user24,user24,LAPTOP-34,B98-3746:user24,127.0.0.1,52.101.195.137,Program start,,Windows,10.4.1.2,02-08-2026 08:48
+300715,IT,user25,user25,LAPTOP-35,B94-8242:user25,10.20.167.180,,Program start,,Windows,10.3.0.0,02-08-2026 08:50
+300716,HR,user26,user26,LAPTOP-36,B96-6096:user26,10.20.163.207,,Program closed,,Windows,10.4.1.2,02-08-2026 08:52
+300717,ENG,user27,user27,LAPTOP-37,B96-2997:user27,127.0.0.1,52.129.163.26,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 08:54
+300718,OPS,user28,user28,LAPTOP-38,B97-3556:user28,10.20.162.104,52.28.70.51,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 08:56
+300719,WORKGROUP,user29,user29,LAPTOP-39,B97-1472:user29,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 08:58
+300720,HR,user0,user0,LAPTOP-00,B99-2972:user0,10.20.164.215,,User logon,SWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 09:00
+300721,HR,user1,user1,LAPTOP-01,B93-5577:user1,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 09:02
+300722,ENG,user2,user2,LAPTOP-02,B96-3727:user2,10.20.168.196,,Program start,,Windows,10.3.0.0,02-08-2026 09:04
+300723,OPS,user3,user3,LAPTOP-03,B91-8059:user3,10.20.165.87,52.54.202.252,Program start,,Windows,10.4.1.2,02-08-2026 09:06
+300724,FIN,user4,user4,LAPTOP-04,B92-9406:user4,10.20.169.214,,Program start,,Windows,10.4.1.2,02-08-2026 09:08
+300725,OPS,user5,user5,LAPTOP-05,B94-8674:user5,10.20.165.19,,Program closed,,Windows,10.3.0.0,02-08-2026 09:10
+300726,OPS,user6,user6,LAPTOP-06,B97-1575:user6,10.20.169.98,52.190.188.64,Program start,,Windows,10.3.0.0,02-08-2026 09:12
+300727,IT,user7,user7,LAPTOP-07,B95-2283:user7,10.20.164.70,52.88.244.189,Program closed,,Windows,10.3.0.0,02-08-2026 09:14
+300728,ENG,user8,user8,LAPTOP-08,B91-8453:user8,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 09:16
+300729,FIN,user9,user9,LAPTOP-09,B93-8017:user9,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 09:18
+300730,IT,user10,user10,LAPTOP-10,B96-7440:user10,10.20.169.100,52.138.50.156,Program start,,Windows,10.4.1.2,02-08-2026 09:20
+300731,OPS,user11,user11,LAPTOP-11,B91-3924:user11,10.20.168.238,,Program start,,Windows,10.4.1.2,02-08-2026 09:22
+300732,ENG,user12,user12,LAPTOP-12,B94-3938:user12,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 09:24
+300733,IT,user13,user13,LAPTOP-13,B95-2271:user13,10.20.167.144,,Program start,,Windows,10.3.0.0,02-08-2026 09:26
+300734,OPS,user14,user14,LAPTOP-14,B91-3053:user14,127.0.0.1,52.108.244.239,Program start,,Windows,10.4.1.2,02-08-2026 09:28
+300735,IT,user15,user15,LAPTOP-15,B91-9664:user15,10.20.168.122,52.125.185.81,User logon,,Windows,10.4.1.2,02-08-2026 09:30
+300736,WORKGROUP,user16,user16,LAPTOP-16,B95-6412:user16,10.20.169.102,,Program closed,,Windows,10.4.1.2,02-08-2026 09:32
+300737,HR,user17,user17,LAPTOP-17,B97-1607:user17,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 09:34
+300738,HR,user18,user18,LAPTOP-18,B98-8403:user18,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 09:36
+300739,OPS,user19,user19,LAPTOP-19,B94-6431:user19,10.20.164.93,52.62.66.81,Program start,,Windows,10.3.0.0,02-08-2026 09:38
+300740,OPS,user20,user20,LAPTOP-20,B97-1675:user20,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 09:40
+300741,ENG,user21,user21,LAPTOP-21,B92-9082:user21,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 09:42
+300742,ENG,user22,user22,LAPTOP-22,B95-5385:user22,10.20.166.218,52.92.120.4,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 09:44
+300743,OPS,user23,user23,LAPTOP-23,B95-2522:user23,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 09:46
+300744,HR,user24,user24,LAPTOP-24,B96-3927:user24,10.20.161.186,52.135.245.230,Program closed,,Windows,10.3.0.0,02-08-2026 09:48
+300745,OPS,user25,user25,LAPTOP-25,B99-3305:user25,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 09:50
+300746,ENG,user26,user26,LAPTOP-26,B95-5336:user26,10.20.163.143,,User logon,OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 09:52
+300747,FIN,user27,user27,LAPTOP-27,B92-4699:user27,10.20.167.245,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 09:54
+300748,IT,user28,user28,LAPTOP-28,B99-7831:user28,10.20.167.112,52.154.168.100,Program closed,,Windows,10.4.1.2,02-08-2026 09:56
+300749,IT,user29,user29,LAPTOP-29,B97-8871:user29,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 09:58
+300750,FIN,user0,user0,LAPTOP-30,B97-2620:user0,127.0.0.1,52.74.62.52,User logon,,Windows,10.3.0.0,02-08-2026 10:00
+300751,IT,user1,user1,LAPTOP-31,B91-8822:user1,127.0.0.1,,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 10:02
+300752,WORKGROUP,user2,user2,LAPTOP-32,B99-9548:user2,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 10:04
+300753,HR,user3,user3,LAPTOP-33,B99-6389:user3,10.20.165.97,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 10:06
+300754,WORKGROUP,user4,user4,LAPTOP-34,B94-5629:user4,127.0.0.1,52.158.155.95,Program start,,Windows,10.4.1.2,02-08-2026 10:08
+300755,OPS,user5,user5,LAPTOP-35,B91-1609:user5,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 10:10
+300756,WORKGROUP,user6,user6,LAPTOP-36,B92-2616:user6,10.20.164.146,,Program closed,,Windows,10.4.1.2,02-08-2026 10:12
+300757,ENG,user7,user7,LAPTOP-37,B92-8268:user7,10.20.166.250,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 10:14
+300758,WORKGROUP,user8,user8,LAPTOP-38,B94-4239:user8,10.20.169.206,52.100.229.11,Program closed,,Windows,10.4.1.2,02-08-2026 10:16
+300759,IT,user9,user9,LAPTOP-39,B97-6528:user9,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 10:18
+300760,ENG,user10,user10,LAPTOP-00,B91-3018:user10,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 10:20
+300761,ENG,user11,user11,LAPTOP-01,B93-4601:user11,10.20.162.179,,User logon,,Windows,10.3.0.0,02-08-2026 10:22
+300762,IT,user12,user12,LAPTOP-02,B97-3410:user12,127.0.0.1,,User logon,changed BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 10:24
+300763,OPS,user13,user13,LAPTOP-03,B92-4069:user13,10.20.163.212,,Program start,,Windows,10.4.1.2,02-08-2026 10:26
+300764,IT,user14,user14,LAPTOP-04,B96-2984:user14,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 10:28
+300765,ENG,user15,user15,LAPTOP-05,B96-1064:user15,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 10:30
+300766,WORKGROUP,user16,user16,LAPTOP-06,B93-3960:user16,10.20.166.160,52.91.211.230,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 10:32
+300767,IT,user17,user17,LAPTOP-07,B97-2063:user17,10.20.165.125,,Program start,,Windows,10.4.1.2,02-08-2026 10:34
+300768,OPS,user18,user18,LAPTOP-08,B92-6770:user18,127.0.0.1,,Program start,,Windows,10.3.0.0,02-08-2026 10:36
+300769,ENG,user19,user19,LAPTOP-09,B98-8004:user19,10.20.165.30,,Program closed,,Windows,10.3.0.0,02-08-2026 10:38
+300770,WORKGROUP,user20,user20,LAPTOP-10,B95-4710:user20,127.0.0.1,,User logon,OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 10:40
+300771,FIN,user21,user21,LAPTOP-11,B95-6602:user21,127.0.0.1,,User logon,SWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 10:42
+300772,OPS,user22,user22,LAPTOP-12,B95-9512:user22,127.0.0.1,52.170.100.75,User logon,changed OWM: Built-in policy (example),Windows,10.4.1.2,02-08-2026 10:44
+300773,FIN,user23,user23,LAPTOP-13,B95-2686:user23,127.0.0.1,52.28.58.120,Program closed,,Windows,10.4.1.2,02-08-2026 10:46
+300774,HR,user24,user24,LAPTOP-14,B96-4320:user24,10.20.166.157,,Program closed,,Windows,10.4.1.2,02-08-2026 10:48
+300775,HR,user25,user25,LAPTOP-15,B95-5466:user25,10.20.169.236,,Program start,,Windows,10.3.0.0,02-08-2026 10:50
+300776,WORKGROUP,user26,user26,LAPTOP-16,B94-9353:user26,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 10:52
+300777,IT,user27,user27,LAPTOP-17,B99-9712:user27,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 10:54
+300778,WORKGROUP,user28,user28,LAPTOP-18,B98-8443:user28,10.20.163.54,,Program closed,,Windows,10.3.0.0,02-08-2026 10:56
+300779,FIN,user29,user29,LAPTOP-19,B96-1108:user29,10.20.161.171,,Program closed,,Windows,10.4.1.2,02-08-2026 10:58
+300780,HR,user0,user0,LAPTOP-20,B98-6728:user0,127.0.0.1,52.32.26.9,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 11:00
+300781,WORKGROUP,user1,user1,LAPTOP-21,B94-9122:user1,10.20.163.44,,Program start,,Windows,10.3.0.0,02-08-2026 11:02
+300782,FIN,user2,user2,LAPTOP-22,B97-2097:user2,127.0.0.1,52.149.126.245,User logon,changed OWM: Built-in policy (example),Windows,10.3.0.0,02-08-2026 11:04
+300783,FIN,user3,user3,LAPTOP-23,B98-5744:user3,10.20.163.136,,Program closed,,Windows,10.3.0.0,02-08-2026 11:06
+300784,FIN,user4,user4,LAPTOP-24,B95-1294:user4,127.0.0.1,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 11:08
+300785,OPS,user5,user5,LAPTOP-25,B93-9625:user5,127.0.0.1,52.172.19.100,Program closed,,Windows,10.4.1.2,02-08-2026 11:10
+300786,OPS,user6,user6,LAPTOP-26,B92-4587:user6,10.20.162.203,,Program start,,Windows,10.3.0.0,02-08-2026 11:12
+300787,IT,user7,user7,LAPTOP-27,B91-2307:user7,127.0.0.1,,Program start,,Windows,10.4.1.2,02-08-2026 11:14
+300788,IT,user8,user8,LAPTOP-28,B93-2684:user8,10.20.163.119,,Program closed,,Windows,10.3.0.0,02-08-2026 11:16
+300789,FIN,user9,user9,LAPTOP-29,B97-8062:user9,10.20.162.56,52.152.207.71,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.3.0.0,02-08-2026 11:18
+300790,OPS,user10,user10,LAPTOP-30,B96-7674:user10,127.0.0.1,,User logon,,Windows,10.4.1.2,02-08-2026 11:20
+300791,HR,user11,user11,LAPTOP-31,B93-7072:user11,127.0.0.1,,Program closed,,Windows,10.3.0.0,02-08-2026 11:22
+300792,OPS,user12,user12,LAPTOP-32,B99-9751:user12,10.20.163.79,,Program start,,Windows,10.3.0.0,02-08-2026 11:24
+300793,OPS,user13,user13,LAPTOP-33,B98-7518:user13,127.0.0.1,,Program closed,,Windows,10.4.1.2,02-08-2026 11:26
+300794,IT,user14,user14,LAPTOP-34,B93-5019:user14,10.20.161.133,,Program start,,Windows,10.4.1.2,02-08-2026 11:28
+300795,WORKGROUP,user15,user15,LAPTOP-35,B96-1129:user15,10.20.166.218,,Program start,,Windows,10.4.1.2,02-08-2026 11:30
+300796,FIN,user16,user16,LAPTOP-36,B95-6218:user16,10.20.168.80,,Program start,,Windows,10.4.1.2,02-08-2026 11:32
+300797,FIN,user17,user17,LAPTOP-37,B95-7923:user17,127.0.0.1,,User logon,BlockWebcam: Allow all applications to use webcam,Windows,10.4.1.2,02-08-2026 11:34
+300798,ENG,user18,user18,LAPTOP-38,B96-9286:user18,10.20.163.118,,User logon,changed SWM: Empty policy,Windows,10.4.1.2,02-08-2026 11:36
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,

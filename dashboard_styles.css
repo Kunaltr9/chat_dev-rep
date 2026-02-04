@@ -1,0 +1,110 @@
+/* Watermark Security Dashboard - Custom Styles */
+
+/* Report Panel Styling */
+#report_panel {
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    background: linear-gradient(135deg, rgba(20, 30, 48, 0.8) 0%, rgba(30, 40, 60, 0.9) 100%) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+    margin-top: 16px !important;
+    margin-bottom: 16px !important;
+}
+
+/* CTA Buttons - Report Selectors */
+.gradio-button {
+    border-radius: 6px !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.gradio-button:hover {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4) !important;
+}
+
+.gradio-button:focus {
+    outline: none !important;
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2) !important;
+}
+
+/* Box Container for Report */
+.gr-box {
+    border-radius: 8px !important;
+    background: linear-gradient(135deg, rgba(20, 30, 48, 0.5) 0%, rgba(30, 40, 60, 0.6) 100%) !important;
+    border: 1px solid rgba(102, 126, 234, 0.2) !important;
+    padding: 24px !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Markdown Headers */
+h1, h2, h3 {
+    letter-spacing: -0.5px !important;
+}
+
+h1 {
+    font-size: 2.5rem !important;
+    margin-bottom: 8px !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+h2, h3 {
+    color: #e0e7ff !important;
+    margin-top: 24px !important;
+    margin-bottom: 12px !important;
+}
+
+/* Input Fields */
+.gradio-textbox input,
+.gradio-textbox textarea {
+    border-radius: 6px !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #e0e7ff !important;
+}
+
+.gradio-textbox input:focus,
+.gradio-textbox textarea:focus {
+    border-color: #667eea !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+/* Responsive Grid for Buttons */
+.gradio-row {
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+}
+
+/* Animation for Report Updates */
+@keyframes reportUpdate {
+    0% {
+        opacity: 0.8;
+        transform: translateY(-4px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gradio-textbox {
+    animation: reportUpdate 0.3s ease-out !important;
+}
+
+/* Scrollable Content */
+.gradio-textbox textarea {
+    max-height: 600px !important;
+    overflow-y: auto !important;
+    padding: 12px !important;
+}
+
+/* Dark theme adjustments */
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}

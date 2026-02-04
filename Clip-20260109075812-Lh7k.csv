@@ -1,0 +1,1201 @@
+﻿SeqNo,Department,User Name,User ID,Computer name,IP Address,Process,Clip Content,Date
+1000,FIN,user0,user0,LAPTOP-00,10.20.197.82,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:00
+1001,SALES,user1,user1,LAPTOP-01,10.20.200.131,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:00
+1002,ENG,user2,user2,LAPTOP-02,10.20.192.63,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:01
+1003,FIN,user3,user3,LAPTOP-03,10.20.176.102,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 19:01
+1004,OPS,user4,user4,LAPTOP-04,10.20.180.167,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:02
+1005,SALES,user5,user5,LAPTOP-05,10.20.167.42,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:02
+1006,WORKGROUP,user6,user6,LAPTOP-06,10.20.198.118,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 19:03
+1007,OPS,user7,user7,LAPTOP-07,10.20.180.196,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:03
+1008,SALES,user8,user8,LAPTOP-08,10.20.178.196,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:04
+1009,HR,user9,user9,LAPTOP-09,10.20.179.181,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 19:04
+1010,ENG,user10,user10,LAPTOP-10,10.20.190.10,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:05
+1011,SALES,user11,user11,LAPTOP-11,10.20.170.187,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:05
+1012,ENG,user12,user12,LAPTOP-12,10.20.181.167,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:06
+1013,WORKGROUP,user13,user13,LAPTOP-13,10.20.193.70,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:06
+1014,IT,user14,user14,LAPTOP-14,10.20.191.188,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:07
+1015,HR,user15,user15,LAPTOP-15,10.20.162.100,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:07
+1016,HR,user16,user16,LAPTOP-16,10.20.180.224,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:08
+1017,WORKGROUP,user17,user17,LAPTOP-17,10.20.177.228,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:08
+1018,WORKGROUP,user18,user18,LAPTOP-18,10.20.183.198,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:09
+1019,SALES,user19,user19,LAPTOP-19,10.20.192.171,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 19:09
+1020,FIN,user20,user20,LAPTOP-20,10.20.180.126,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:10
+1021,WORKGROUP,user21,user21,LAPTOP-21,10.20.161.59,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:10
+1022,WORKGROUP,user22,user22,LAPTOP-22,10.20.199.214,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:11
+1023,ENG,user23,user23,LAPTOP-23,10.20.192.61,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:11
+1024,HR,user24,user24,LAPTOP-24,10.20.191.172,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:12
+1025,FIN,user0,user0,LAPTOP-25,10.20.196.140,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:12
+1026,FIN,user1,user1,LAPTOP-26,10.20.183.244,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 19:13
+1027,FIN,user2,user2,LAPTOP-27,10.20.193.51,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 19:13
+1028,OPS,user3,user3,LAPTOP-28,10.20.160.171,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 19:14
+1029,OPS,user4,user4,LAPTOP-29,10.20.166.212,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:14
+1030,WORKGROUP,user5,user5,LAPTOP-30,10.20.164.11,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:15
+1031,OPS,user6,user6,LAPTOP-31,10.20.162.234,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:15
+1032,SALES,user7,user7,LAPTOP-32,10.20.167.119,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:16
+1033,SALES,user8,user8,LAPTOP-33,10.20.174.196,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:16
+1034,SALES,user9,user9,LAPTOP-34,10.20.186.236,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:17
+1035,ENG,user10,user10,LAPTOP-35,10.20.182.246,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:17
+1036,WORKGROUP,user11,user11,LAPTOP-36,10.20.184.202,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:18
+1037,IT,user12,user12,LAPTOP-37,10.20.160.241,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:18
+1038,FIN,user13,user13,LAPTOP-38,10.20.195.68,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:19
+1039,ENG,user14,user14,LAPTOP-39,10.20.165.227,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:19
+1040,OPS,user15,user15,LAPTOP-00,10.20.173.139,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:20
+1041,OPS,user16,user16,LAPTOP-01,10.20.195.201,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:20
+1042,HR,user17,user17,LAPTOP-02,10.20.177.161,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 19:21
+1043,ENG,user18,user18,LAPTOP-03,10.20.187.63,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:21
+1044,ENG,user19,user19,LAPTOP-04,10.20.161.175,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:22
+1045,IT,user20,user20,LAPTOP-05,10.20.186.135,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:22
+1046,WORKGROUP,user21,user21,LAPTOP-06,10.20.183.221,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:23
+1047,IT,user22,user22,LAPTOP-07,10.20.163.154,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:23
+1048,IT,user23,user23,LAPTOP-08,10.20.174.222,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:24
+1049,ENG,user24,user24,LAPTOP-09,10.20.192.99,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:24
+1050,WORKGROUP,user0,user0,LAPTOP-10,10.20.172.185,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:25
+1051,WORKGROUP,user1,user1,LAPTOP-11,10.20.182.93,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:25
+1052,SALES,user2,user2,LAPTOP-12,10.20.191.38,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:26
+1053,WORKGROUP,user3,user3,LAPTOP-13,10.20.197.167,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:26
+1054,WORKGROUP,user4,user4,LAPTOP-14,10.20.178.157,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:27
+1055,ENG,user5,user5,LAPTOP-15,10.20.172.165,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:27
+1056,SALES,user6,user6,LAPTOP-16,10.20.183.89,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 19:28
+1057,OPS,user7,user7,LAPTOP-17,10.20.176.90,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:28
+1058,IT,user8,user8,LAPTOP-18,10.20.181.55,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:29
+1059,ENG,user9,user9,LAPTOP-19,10.20.181.112,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:29
+1060,ENG,user10,user10,LAPTOP-20,10.20.181.184,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 19:30
+1061,HR,user11,user11,LAPTOP-21,10.20.166.28,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 19:30
+1062,OPS,user12,user12,LAPTOP-22,10.20.163.220,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:31
+1063,ENG,user13,user13,LAPTOP-23,10.20.163.35,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 19:31
+1064,FIN,user14,user14,LAPTOP-24,10.20.177.199,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:32
+1065,ENG,user15,user15,LAPTOP-25,10.20.170.134,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:32
+1066,ENG,user16,user16,LAPTOP-26,10.20.176.177,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:33
+1067,OPS,user17,user17,LAPTOP-27,10.20.170.29,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 19:33
+1068,HR,user18,user18,LAPTOP-28,10.20.189.128,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 19:34
+1069,HR,user19,user19,LAPTOP-29,10.20.160.125,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:34
+1070,ENG,user20,user20,LAPTOP-30,10.20.199.173,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:35
+1071,HR,user21,user21,LAPTOP-31,10.20.198.223,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:35
+1072,HR,user22,user22,LAPTOP-32,10.20.190.66,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:36
+1073,SALES,user23,user23,LAPTOP-33,10.20.196.157,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:36
+1074,ENG,user24,user24,LAPTOP-34,10.20.169.41,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:37
+1075,ENG,user0,user0,LAPTOP-35,10.20.179.206,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 19:37
+1076,SALES,user1,user1,LAPTOP-36,10.20.185.52,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:38
+1077,HR,user2,user2,LAPTOP-37,10.20.196.36,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:38
+1078,SALES,user3,user3,LAPTOP-38,10.20.166.242,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:39
+1079,ENG,user4,user4,LAPTOP-39,10.20.188.97,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:39
+1080,OPS,user5,user5,LAPTOP-00,10.20.162.75,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:40
+1081,FIN,user6,user6,LAPTOP-01,10.20.180.142,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:40
+1082,FIN,user7,user7,LAPTOP-02,10.20.194.214,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:41
+1083,IT,user8,user8,LAPTOP-03,10.20.190.95,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:41
+1084,FIN,user9,user9,LAPTOP-04,10.20.194.125,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:42
+1085,OPS,user10,user10,LAPTOP-05,10.20.180.94,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:42
+1086,ENG,user11,user11,LAPTOP-06,10.20.193.79,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 19:43
+1087,WORKGROUP,user12,user12,LAPTOP-07,10.20.167.210,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:43
+1088,SALES,user13,user13,LAPTOP-08,10.20.179.244,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:44
+1089,IT,user14,user14,LAPTOP-09,10.20.178.126,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:44
+1090,ENG,user15,user15,LAPTOP-10,10.20.179.55,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:45
+1091,WORKGROUP,user16,user16,LAPTOP-11,10.20.184.76,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 19:45
+1092,OPS,user17,user17,LAPTOP-12,10.20.194.149,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:46
+1093,SALES,user18,user18,LAPTOP-13,10.20.164.16,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:46
+1094,IT,user19,user19,LAPTOP-14,10.20.160.78,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:47
+1095,IT,user20,user20,LAPTOP-15,10.20.194.93,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:47
+1096,HR,user21,user21,LAPTOP-16,10.20.188.72,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:48
+1097,WORKGROUP,user22,user22,LAPTOP-17,10.20.178.223,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:48
+1098,IT,user23,user23,LAPTOP-18,10.20.198.134,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 19:49
+1099,ENG,user24,user24,LAPTOP-19,10.20.181.226,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:49
+1100,SALES,user0,user0,LAPTOP-20,10.20.186.180,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:50
+1101,OPS,user1,user1,LAPTOP-21,10.20.191.174,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:50
+1102,SALES,user2,user2,LAPTOP-22,10.20.170.232,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 19:51
+1103,HR,user3,user3,LAPTOP-23,10.20.197.43,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:51
+1104,IT,user4,user4,LAPTOP-24,10.20.185.231,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:52
+1105,IT,user5,user5,LAPTOP-25,10.20.195.16,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:52
+1106,OPS,user6,user6,LAPTOP-26,10.20.169.131,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:53
+1107,WORKGROUP,user7,user7,LAPTOP-27,10.20.169.21,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:53
+1108,OPS,user8,user8,LAPTOP-28,10.20.178.227,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:54
+1109,SALES,user9,user9,LAPTOP-29,10.20.174.34,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:54
+1110,HR,user10,user10,LAPTOP-30,10.20.192.107,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:55
+1111,IT,user11,user11,LAPTOP-31,10.20.195.63,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:55
+1112,FIN,user12,user12,LAPTOP-32,10.20.188.174,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:56
+1113,OPS,user13,user13,LAPTOP-33,10.20.198.15,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:56
+1114,SALES,user14,user14,LAPTOP-34,10.20.175.118,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 19:57
+1115,HR,user15,user15,LAPTOP-35,10.20.175.21,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 19:57
+1116,WORKGROUP,user16,user16,LAPTOP-36,10.20.181.143,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:58
+1117,ENG,user17,user17,LAPTOP-37,10.20.163.166,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 19:58
+1118,ENG,user18,user18,LAPTOP-38,10.20.161.197,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:59
+1119,HR,user19,user19,LAPTOP-39,10.20.200.103,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 19:59
+1120,WORKGROUP,user20,user20,LAPTOP-00,10.20.198.33,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:00
+1121,HR,user21,user21,LAPTOP-01,10.20.172.245,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:00
+1122,FIN,user22,user22,LAPTOP-02,10.20.186.231,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:01
+1123,FIN,user23,user23,LAPTOP-03,10.20.185.70,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:01
+1124,HR,user24,user24,LAPTOP-04,10.20.199.95,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 20:02
+1125,FIN,user0,user0,LAPTOP-05,10.20.191.148,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:02
+1126,OPS,user1,user1,LAPTOP-06,10.20.176.155,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:03
+1127,OPS,user2,user2,LAPTOP-07,10.20.168.118,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:03
+1128,ENG,user3,user3,LAPTOP-08,10.20.196.204,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:04
+1129,SALES,user4,user4,LAPTOP-09,10.20.189.63,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:04
+1130,HR,user5,user5,LAPTOP-10,10.20.190.38,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:05
+1131,SALES,user6,user6,LAPTOP-11,10.20.177.198,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:05
+1132,IT,user7,user7,LAPTOP-12,10.20.181.217,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:06
+1133,ENG,user8,user8,LAPTOP-13,10.20.187.186,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:06
+1134,FIN,user9,user9,LAPTOP-14,10.20.187.213,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:07
+1135,HR,user10,user10,LAPTOP-15,10.20.195.24,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:07
+1136,SALES,user11,user11,LAPTOP-16,10.20.162.80,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 20:08
+1137,SALES,user12,user12,LAPTOP-17,10.20.165.172,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:08
+1138,ENG,user13,user13,LAPTOP-18,10.20.185.238,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:09
+1139,SALES,user14,user14,LAPTOP-19,10.20.173.169,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:09
+1140,SALES,user15,user15,LAPTOP-20,10.20.170.170,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:10
+1141,IT,user16,user16,LAPTOP-21,10.20.186.94,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:10
+1142,SALES,user17,user17,LAPTOP-22,10.20.197.123,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:11
+1143,SALES,user18,user18,LAPTOP-23,10.20.167.166,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:11
+1144,SALES,user19,user19,LAPTOP-24,10.20.167.219,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:12
+1145,WORKGROUP,user20,user20,LAPTOP-25,10.20.188.167,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:12
+1146,HR,user21,user21,LAPTOP-26,10.20.180.124,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:13
+1147,ENG,user22,user22,LAPTOP-27,10.20.164.83,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:13
+1148,WORKGROUP,user23,user23,LAPTOP-28,10.20.192.198,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:14
+1149,WORKGROUP,user24,user24,LAPTOP-29,10.20.161.91,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:14
+1150,WORKGROUP,user0,user0,LAPTOP-30,10.20.186.118,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:15
+1151,HR,user1,user1,LAPTOP-31,10.20.177.157,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:15
+1152,SALES,user2,user2,LAPTOP-32,10.20.197.70,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:16
+1153,SALES,user3,user3,LAPTOP-33,10.20.160.196,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:16
+1154,HR,user4,user4,LAPTOP-34,10.20.177.201,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:17
+1155,WORKGROUP,user5,user5,LAPTOP-35,10.20.191.212,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:17
+1156,SALES,user6,user6,LAPTOP-36,10.20.175.202,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:18
+1157,WORKGROUP,user7,user7,LAPTOP-37,10.20.198.186,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:18
+1158,FIN,user8,user8,LAPTOP-38,10.20.199.143,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 20:19
+1159,WORKGROUP,user9,user9,LAPTOP-39,10.20.177.28,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:19
+1160,WORKGROUP,user10,user10,LAPTOP-00,10.20.173.190,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:20
+1161,OPS,user11,user11,LAPTOP-01,10.20.200.150,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:20
+1162,SALES,user12,user12,LAPTOP-02,10.20.160.143,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:21
+1163,IT,user13,user13,LAPTOP-03,10.20.160.64,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:21
+1164,WORKGROUP,user14,user14,LAPTOP-04,10.20.186.193,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:22
+1165,ENG,user15,user15,LAPTOP-05,10.20.191.39,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:22
+1166,SALES,user16,user16,LAPTOP-06,10.20.165.148,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:23
+1167,OPS,user17,user17,LAPTOP-07,10.20.189.55,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:23
+1168,IT,user18,user18,LAPTOP-08,10.20.163.239,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:24
+1169,HR,user19,user19,LAPTOP-09,10.20.173.55,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:24
+1170,IT,user20,user20,LAPTOP-10,10.20.162.64,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:25
+1171,FIN,user21,user21,LAPTOP-11,10.20.167.136,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:25
+1172,ENG,user22,user22,LAPTOP-12,10.20.180.64,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:26
+1173,ENG,user23,user23,LAPTOP-13,10.20.165.137,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:26
+1174,IT,user24,user24,LAPTOP-14,10.20.190.135,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:27
+1175,WORKGROUP,user0,user0,LAPTOP-15,10.20.178.139,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:27
+1176,OPS,user1,user1,LAPTOP-16,10.20.182.199,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 20:28
+1177,WORKGROUP,user2,user2,LAPTOP-17,10.20.195.44,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:28
+1178,WORKGROUP,user3,user3,LAPTOP-18,10.20.173.31,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:29
+1179,ENG,user4,user4,LAPTOP-19,10.20.181.54,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:29
+1180,HR,user5,user5,LAPTOP-20,10.20.164.120,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:30
+1181,IT,user6,user6,LAPTOP-21,10.20.164.162,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:30
+1182,SALES,user7,user7,LAPTOP-22,10.20.163.244,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:31
+1183,SALES,user8,user8,LAPTOP-23,10.20.198.40,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:31
+1184,ENG,user9,user9,LAPTOP-24,10.20.163.219,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:32
+1185,SALES,user10,user10,LAPTOP-25,10.20.184.87,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:32
+1186,SALES,user11,user11,LAPTOP-26,10.20.196.30,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:33
+1187,WORKGROUP,user12,user12,LAPTOP-27,10.20.191.124,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:33
+1188,WORKGROUP,user13,user13,LAPTOP-28,10.20.200.122,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:34
+1189,OPS,user14,user14,LAPTOP-29,10.20.180.180,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:34
+1190,HR,user15,user15,LAPTOP-30,10.20.180.132,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:35
+1191,HR,user16,user16,LAPTOP-31,10.20.168.128,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:35
+1192,ENG,user17,user17,LAPTOP-32,10.20.189.19,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:36
+1193,OPS,user18,user18,LAPTOP-33,10.20.197.111,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:36
+1194,HR,user19,user19,LAPTOP-34,10.20.190.48,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:37
+1195,WORKGROUP,user20,user20,LAPTOP-35,10.20.189.210,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 20:37
+1196,WORKGROUP,user21,user21,LAPTOP-36,10.20.184.174,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:38
+1197,IT,user22,user22,LAPTOP-37,10.20.182.188,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:38
+1198,HR,user23,user23,LAPTOP-38,10.20.186.214,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:39
+1199,SALES,user24,user24,LAPTOP-39,10.20.163.220,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:39
+1200,WORKGROUP,user0,user0,LAPTOP-00,10.20.171.129,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:40
+1201,FIN,user1,user1,LAPTOP-01,10.20.182.200,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:40
+1202,ENG,user2,user2,LAPTOP-02,10.20.164.178,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:41
+1203,WORKGROUP,user3,user3,LAPTOP-03,10.20.198.46,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:41
+1204,HR,user4,user4,LAPTOP-04,10.20.180.62,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:42
+1205,WORKGROUP,user5,user5,LAPTOP-05,10.20.161.106,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:42
+1206,WORKGROUP,user6,user6,LAPTOP-06,10.20.183.165,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:43
+1207,IT,user7,user7,LAPTOP-07,10.20.182.102,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:43
+1208,OPS,user8,user8,LAPTOP-08,10.20.177.239,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:44
+1209,IT,user9,user9,LAPTOP-09,10.20.172.21,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:44
+1210,HR,user10,user10,LAPTOP-10,10.20.194.235,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:45
+1211,SALES,user11,user11,LAPTOP-11,10.20.199.40,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:45
+1212,ENG,user12,user12,LAPTOP-12,10.20.197.44,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:46
+1213,WORKGROUP,user13,user13,LAPTOP-13,10.20.184.235,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:46
+1214,SALES,user14,user14,LAPTOP-14,10.20.186.106,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:47
+1215,IT,user15,user15,LAPTOP-15,10.20.188.240,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:47
+1216,SALES,user16,user16,LAPTOP-16,10.20.178.10,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 20:48
+1217,OPS,user17,user17,LAPTOP-17,10.20.186.152,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:48
+1218,ENG,user18,user18,LAPTOP-18,10.20.171.126,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:49
+1219,OPS,user19,user19,LAPTOP-19,10.20.166.205,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:49
+1220,IT,user20,user20,LAPTOP-20,10.20.197.89,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:50
+1221,WORKGROUP,user21,user21,LAPTOP-21,10.20.200.214,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:50
+1222,FIN,user22,user22,LAPTOP-22,10.20.169.177,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:51
+1223,OPS,user23,user23,LAPTOP-23,10.20.192.50,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:51
+1224,FIN,user24,user24,LAPTOP-24,10.20.185.43,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 20:52
+1225,FIN,user0,user0,LAPTOP-25,10.20.191.218,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:52
+1226,FIN,user1,user1,LAPTOP-26,10.20.161.86,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:53
+1227,WORKGROUP,user2,user2,LAPTOP-27,10.20.160.117,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:53
+1228,WORKGROUP,user3,user3,LAPTOP-28,10.20.168.48,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:54
+1229,IT,user4,user4,LAPTOP-29,10.20.197.171,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:54
+1230,HR,user5,user5,LAPTOP-30,10.20.179.115,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:55
+1231,HR,user6,user6,LAPTOP-31,10.20.179.196,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:55
+1232,FIN,user7,user7,LAPTOP-32,10.20.193.121,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:56
+1233,OPS,user8,user8,LAPTOP-33,10.20.179.173,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:56
+1234,ENG,user9,user9,LAPTOP-34,10.20.167.95,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:57
+1235,IT,user10,user10,LAPTOP-35,10.20.174.83,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 20:57
+1236,SALES,user11,user11,LAPTOP-36,10.20.198.76,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 20:58
+1237,IT,user12,user12,LAPTOP-37,10.20.183.40,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 20:58
+1238,OPS,user13,user13,LAPTOP-38,10.20.165.96,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:59
+1239,FIN,user14,user14,LAPTOP-39,10.20.197.51,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 20:59
+1240,FIN,user15,user15,LAPTOP-00,10.20.192.17,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:00
+1241,ENG,user16,user16,LAPTOP-01,10.20.183.138,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:00
+1242,OPS,user17,user17,LAPTOP-02,10.20.162.239,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:01
+1243,HR,user18,user18,LAPTOP-03,10.20.193.225,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:01
+1244,WORKGROUP,user19,user19,LAPTOP-04,10.20.193.115,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:02
+1245,SALES,user20,user20,LAPTOP-05,10.20.160.182,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:02
+1246,SALES,user21,user21,LAPTOP-06,10.20.169.59,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:03
+1247,ENG,user22,user22,LAPTOP-07,10.20.176.157,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:03
+1248,ENG,user23,user23,LAPTOP-08,10.20.179.96,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 21:04
+1249,HR,user24,user24,LAPTOP-09,10.20.178.20,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:04
+1250,HR,user0,user0,LAPTOP-10,10.20.168.78,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:05
+1251,WORKGROUP,user1,user1,LAPTOP-11,10.20.181.190,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:05
+1252,OPS,user2,user2,LAPTOP-12,10.20.173.37,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:06
+1253,SALES,user3,user3,LAPTOP-13,10.20.189.24,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:06
+1254,OPS,user4,user4,LAPTOP-14,10.20.169.24,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 21:07
+1255,FIN,user5,user5,LAPTOP-15,10.20.197.173,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:07
+1256,FIN,user6,user6,LAPTOP-16,10.20.169.186,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:08
+1257,ENG,user7,user7,LAPTOP-17,10.20.177.177,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:08
+1258,WORKGROUP,user8,user8,LAPTOP-18,10.20.187.158,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:09
+1259,IT,user9,user9,LAPTOP-19,10.20.167.87,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:09
+1260,HR,user10,user10,LAPTOP-20,10.20.200.191,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:10
+1261,IT,user11,user11,LAPTOP-21,10.20.175.173,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:10
+1262,ENG,user12,user12,LAPTOP-22,10.20.193.53,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:11
+1263,ENG,user13,user13,LAPTOP-23,10.20.172.61,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:11
+1264,WORKGROUP,user14,user14,LAPTOP-24,10.20.190.112,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:12
+1265,ENG,user15,user15,LAPTOP-25,10.20.177.12,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:12
+1266,IT,user16,user16,LAPTOP-26,10.20.167.23,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:13
+1267,HR,user17,user17,LAPTOP-27,10.20.194.167,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:13
+1268,IT,user18,user18,LAPTOP-28,10.20.173.77,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:14
+1269,IT,user19,user19,LAPTOP-29,10.20.184.153,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:14
+1270,IT,user20,user20,LAPTOP-30,10.20.188.138,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:15
+1271,HR,user21,user21,LAPTOP-31,10.20.163.174,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 21:15
+1272,WORKGROUP,user22,user22,LAPTOP-32,10.20.196.205,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 21:16
+1273,SALES,user23,user23,LAPTOP-33,10.20.171.151,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:16
+1274,ENG,user24,user24,LAPTOP-34,10.20.195.167,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:17
+1275,ENG,user0,user0,LAPTOP-35,10.20.166.108,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:17
+1276,OPS,user1,user1,LAPTOP-36,10.20.161.36,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:18
+1277,IT,user2,user2,LAPTOP-37,10.20.170.24,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:18
+1278,FIN,user3,user3,LAPTOP-38,10.20.174.52,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:19
+1279,ENG,user4,user4,LAPTOP-39,10.20.186.173,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:19
+1280,HR,user5,user5,LAPTOP-00,10.20.194.134,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:20
+1281,OPS,user6,user6,LAPTOP-01,10.20.193.45,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 21:20
+1282,FIN,user7,user7,LAPTOP-02,10.20.189.103,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:21
+1283,OPS,user8,user8,LAPTOP-03,10.20.174.50,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:21
+1284,FIN,user9,user9,LAPTOP-04,10.20.178.215,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:22
+1285,HR,user10,user10,LAPTOP-05,10.20.182.66,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 21:22
+1286,FIN,user11,user11,LAPTOP-06,10.20.195.50,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:23
+1287,SALES,user12,user12,LAPTOP-07,10.20.175.80,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:23
+1288,SALES,user13,user13,LAPTOP-08,10.20.171.19,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:24
+1289,WORKGROUP,user14,user14,LAPTOP-09,10.20.172.148,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:24
+1290,SALES,user15,user15,LAPTOP-10,10.20.192.107,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:25
+1291,IT,user16,user16,LAPTOP-11,10.20.176.36,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:25
+1292,SALES,user17,user17,LAPTOP-12,10.20.192.110,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 21:26
+1293,IT,user18,user18,LAPTOP-13,10.20.186.33,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:26
+1294,FIN,user19,user19,LAPTOP-14,10.20.192.72,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 21:27
+1295,OPS,user20,user20,LAPTOP-15,10.20.189.45,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:27
+1296,OPS,user21,user21,LAPTOP-16,10.20.168.39,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:28
+1297,SALES,user22,user22,LAPTOP-17,10.20.180.218,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:28
+1298,WORKGROUP,user23,user23,LAPTOP-18,10.20.167.189,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 21:29
+1299,IT,user24,user24,LAPTOP-19,10.20.177.28,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:29
+1300,ENG,user0,user0,LAPTOP-20,10.20.170.48,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:30
+1301,ENG,user1,user1,LAPTOP-21,10.20.181.125,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:30
+1302,SALES,user2,user2,LAPTOP-22,10.20.172.89,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:31
+1303,WORKGROUP,user3,user3,LAPTOP-23,10.20.186.234,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:31
+1304,FIN,user4,user4,LAPTOP-24,10.20.183.240,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 21:32
+1305,ENG,user5,user5,LAPTOP-25,10.20.184.165,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:32
+1306,OPS,user6,user6,LAPTOP-26,10.20.189.122,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:33
+1307,IT,user7,user7,LAPTOP-27,10.20.182.207,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:33
+1308,IT,user8,user8,LAPTOP-28,10.20.196.35,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 21:34
+1309,FIN,user9,user9,LAPTOP-29,10.20.191.233,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:34
+1310,FIN,user10,user10,LAPTOP-30,10.20.160.211,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:35
+1311,IT,user11,user11,LAPTOP-31,10.20.170.116,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 21:35
+1312,IT,user12,user12,LAPTOP-32,10.20.178.69,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:36
+1313,FIN,user13,user13,LAPTOP-33,10.20.172.158,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:36
+1314,WORKGROUP,user14,user14,LAPTOP-34,10.20.167.134,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:37
+1315,WORKGROUP,user15,user15,LAPTOP-35,10.20.165.18,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:37
+1316,ENG,user16,user16,LAPTOP-36,10.20.174.242,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:38
+1317,HR,user17,user17,LAPTOP-37,10.20.172.11,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:38
+1318,WORKGROUP,user18,user18,LAPTOP-38,10.20.188.231,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:39
+1319,WORKGROUP,user19,user19,LAPTOP-39,10.20.183.95,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 21:39
+1320,HR,user20,user20,LAPTOP-00,10.20.194.31,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:40
+1321,SALES,user21,user21,LAPTOP-01,10.20.194.110,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:40
+1322,WORKGROUP,user22,user22,LAPTOP-02,10.20.162.52,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:41
+1323,HR,user23,user23,LAPTOP-03,10.20.186.110,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 21:41
+1324,WORKGROUP,user24,user24,LAPTOP-04,10.20.186.108,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:42
+1325,OPS,user0,user0,LAPTOP-05,10.20.196.250,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:42
+1326,WORKGROUP,user1,user1,LAPTOP-06,10.20.189.116,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:43
+1327,ENG,user2,user2,LAPTOP-07,10.20.175.198,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:43
+1328,HR,user3,user3,LAPTOP-08,10.20.188.174,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:44
+1329,WORKGROUP,user4,user4,LAPTOP-09,10.20.181.28,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:44
+1330,HR,user5,user5,LAPTOP-10,10.20.168.173,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:45
+1331,WORKGROUP,user6,user6,LAPTOP-11,10.20.179.49,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:45
+1332,OPS,user7,user7,LAPTOP-12,10.20.197.223,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:46
+1333,IT,user8,user8,LAPTOP-13,10.20.179.53,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:46
+1334,FIN,user9,user9,LAPTOP-14,10.20.169.177,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:47
+1335,FIN,user10,user10,LAPTOP-15,10.20.165.91,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:47
+1336,IT,user11,user11,LAPTOP-16,10.20.195.50,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:48
+1337,FIN,user12,user12,LAPTOP-17,10.20.180.142,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:48
+1338,HR,user13,user13,LAPTOP-18,10.20.176.169,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:49
+1339,OPS,user14,user14,LAPTOP-19,10.20.185.176,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:49
+1340,SALES,user15,user15,LAPTOP-20,10.20.196.223,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:50
+1341,SALES,user16,user16,LAPTOP-21,10.20.165.21,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:50
+1342,HR,user17,user17,LAPTOP-22,10.20.188.235,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:51
+1343,HR,user18,user18,LAPTOP-23,10.20.200.81,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:51
+1344,WORKGROUP,user19,user19,LAPTOP-24,10.20.163.20,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:52
+1345,SALES,user20,user20,LAPTOP-25,10.20.168.85,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:52
+1346,ENG,user21,user21,LAPTOP-26,10.20.173.134,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:53
+1347,HR,user22,user22,LAPTOP-27,10.20.174.107,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:53
+1348,WORKGROUP,user23,user23,LAPTOP-28,10.20.176.246,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:54
+1349,WORKGROUP,user24,user24,LAPTOP-29,10.20.161.246,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:54
+1350,WORKGROUP,user0,user0,LAPTOP-30,10.20.192.45,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:55
+1351,FIN,user1,user1,LAPTOP-31,10.20.161.135,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:55
+1352,HR,user2,user2,LAPTOP-32,10.20.184.210,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 21:56
+1353,WORKGROUP,user3,user3,LAPTOP-33,10.20.178.20,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:56
+1354,ENG,user4,user4,LAPTOP-34,10.20.166.108,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:57
+1355,ENG,user5,user5,LAPTOP-35,10.20.181.189,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:57
+1356,OPS,user6,user6,LAPTOP-36,10.20.191.44,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 21:58
+1357,FIN,user7,user7,LAPTOP-37,10.20.196.241,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:58
+1358,FIN,user8,user8,LAPTOP-38,10.20.175.130,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 21:59
+1359,FIN,user9,user9,LAPTOP-39,10.20.192.84,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 21:59
+1360,WORKGROUP,user10,user10,LAPTOP-00,10.20.192.249,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:00
+1361,FIN,user11,user11,LAPTOP-01,10.20.199.94,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:00
+1362,WORKGROUP,user12,user12,LAPTOP-02,10.20.169.112,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:01
+1363,ENG,user13,user13,LAPTOP-03,10.20.187.158,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:01
+1364,WORKGROUP,user14,user14,LAPTOP-04,10.20.162.90,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:02
+1365,HR,user15,user15,LAPTOP-05,10.20.169.78,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:02
+1366,IT,user16,user16,LAPTOP-06,10.20.186.102,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:03
+1367,IT,user17,user17,LAPTOP-07,10.20.194.83,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:03
+1368,OPS,user18,user18,LAPTOP-08,10.20.193.202,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:04
+1369,WORKGROUP,user19,user19,LAPTOP-09,10.20.193.214,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:04
+1370,FIN,user20,user20,LAPTOP-10,10.20.183.100,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:05
+1371,HR,user21,user21,LAPTOP-11,10.20.172.163,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:05
+1372,IT,user22,user22,LAPTOP-12,10.20.188.162,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 22:06
+1373,HR,user23,user23,LAPTOP-13,10.20.190.71,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:06
+1374,FIN,user24,user24,LAPTOP-14,10.20.186.131,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:07
+1375,HR,user0,user0,LAPTOP-15,10.20.179.201,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:07
+1376,OPS,user1,user1,LAPTOP-16,10.20.170.225,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:08
+1377,WORKGROUP,user2,user2,LAPTOP-17,10.20.176.16,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:08
+1378,HR,user3,user3,LAPTOP-18,10.20.166.111,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:09
+1379,HR,user4,user4,LAPTOP-19,10.20.184.146,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:09
+1380,WORKGROUP,user5,user5,LAPTOP-20,10.20.172.14,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:10
+1381,SALES,user6,user6,LAPTOP-21,10.20.199.213,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:10
+1382,FIN,user7,user7,LAPTOP-22,10.20.173.172,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:11
+1383,OPS,user8,user8,LAPTOP-23,10.20.189.32,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:11
+1384,HR,user9,user9,LAPTOP-24,10.20.188.10,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:12
+1385,ENG,user10,user10,LAPTOP-25,10.20.192.202,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:12
+1386,ENG,user11,user11,LAPTOP-26,10.20.173.249,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:13
+1387,FIN,user12,user12,LAPTOP-27,10.20.188.171,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:13
+1388,HR,user13,user13,LAPTOP-28,10.20.164.196,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:14
+1389,OPS,user14,user14,LAPTOP-29,10.20.163.149,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:14
+1390,SALES,user15,user15,LAPTOP-30,10.20.187.116,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:15
+1391,OPS,user16,user16,LAPTOP-31,10.20.189.30,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:15
+1392,IT,user17,user17,LAPTOP-32,10.20.179.147,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:16
+1393,IT,user18,user18,LAPTOP-33,10.20.193.64,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:16
+1394,SALES,user19,user19,LAPTOP-34,10.20.165.47,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:17
+1395,FIN,user20,user20,LAPTOP-35,10.20.183.26,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:17
+1396,IT,user21,user21,LAPTOP-36,10.20.193.170,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:18
+1397,OPS,user22,user22,LAPTOP-37,10.20.164.67,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:18
+1398,ENG,user23,user23,LAPTOP-38,10.20.197.87,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:19
+1399,ENG,user24,user24,LAPTOP-39,10.20.171.141,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:19
+1400,FIN,user0,user0,LAPTOP-00,10.20.170.134,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:20
+1401,OPS,user1,user1,LAPTOP-01,10.20.164.248,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:20
+1402,FIN,user2,user2,LAPTOP-02,10.20.164.216,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:21
+1403,IT,user3,user3,LAPTOP-03,10.20.171.185,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:21
+1404,WORKGROUP,user4,user4,LAPTOP-04,10.20.199.88,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:22
+1405,IT,user5,user5,LAPTOP-05,10.20.190.154,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:22
+1406,ENG,user6,user6,LAPTOP-06,10.20.171.67,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 22:23
+1407,HR,user7,user7,LAPTOP-07,10.20.163.66,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:23
+1408,IT,user8,user8,LAPTOP-08,10.20.176.104,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:24
+1409,ENG,user9,user9,LAPTOP-09,10.20.195.155,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 22:24
+1410,WORKGROUP,user10,user10,LAPTOP-10,10.20.164.114,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:25
+1411,ENG,user11,user11,LAPTOP-11,10.20.161.184,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:25
+1412,WORKGROUP,user12,user12,LAPTOP-12,10.20.172.86,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:26
+1413,WORKGROUP,user13,user13,LAPTOP-13,10.20.198.128,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:26
+1414,HR,user14,user14,LAPTOP-14,10.20.177.51,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:27
+1415,OPS,user15,user15,LAPTOP-15,10.20.177.72,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:27
+1416,FIN,user16,user16,LAPTOP-16,10.20.195.82,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:28
+1417,SALES,user17,user17,LAPTOP-17,10.20.167.58,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:28
+1418,HR,user18,user18,LAPTOP-18,10.20.189.29,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:29
+1419,SALES,user19,user19,LAPTOP-19,10.20.191.111,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:29
+1420,WORKGROUP,user20,user20,LAPTOP-20,10.20.164.89,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:30
+1421,FIN,user21,user21,LAPTOP-21,10.20.195.52,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:30
+1422,HR,user22,user22,LAPTOP-22,10.20.163.61,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 22:31
+1423,SALES,user23,user23,LAPTOP-23,10.20.187.117,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:31
+1424,ENG,user24,user24,LAPTOP-24,10.20.186.245,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:32
+1425,OPS,user0,user0,LAPTOP-25,10.20.186.73,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:32
+1426,FIN,user1,user1,LAPTOP-26,10.20.190.47,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 22:33
+1427,WORKGROUP,user2,user2,LAPTOP-27,10.20.176.109,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:33
+1428,WORKGROUP,user3,user3,LAPTOP-28,10.20.182.113,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:34
+1429,FIN,user4,user4,LAPTOP-29,10.20.183.29,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:34
+1430,OPS,user5,user5,LAPTOP-30,10.20.197.152,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:35
+1431,SALES,user6,user6,LAPTOP-31,10.20.161.69,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:35
+1432,HR,user7,user7,LAPTOP-32,10.20.198.240,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:36
+1433,WORKGROUP,user8,user8,LAPTOP-33,10.20.178.161,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:36
+1434,FIN,user9,user9,LAPTOP-34,10.20.172.155,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:37
+1435,ENG,user10,user10,LAPTOP-35,10.20.191.231,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:37
+1436,WORKGROUP,user11,user11,LAPTOP-36,10.20.194.15,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:38
+1437,WORKGROUP,user12,user12,LAPTOP-37,10.20.174.225,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 22:38
+1438,ENG,user13,user13,LAPTOP-38,10.20.191.214,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:39
+1439,SALES,user14,user14,LAPTOP-39,10.20.162.108,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:39
+1440,FIN,user15,user15,LAPTOP-00,10.20.170.183,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:40
+1441,OPS,user16,user16,LAPTOP-01,10.20.189.53,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:40
+1442,IT,user17,user17,LAPTOP-02,10.20.186.107,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:41
+1443,SALES,user18,user18,LAPTOP-03,10.20.169.109,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:41
+1444,IT,user19,user19,LAPTOP-04,10.20.164.227,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:42
+1445,WORKGROUP,user20,user20,LAPTOP-05,10.20.174.144,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:42
+1446,FIN,user21,user21,LAPTOP-06,10.20.185.23,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:43
+1447,FIN,user22,user22,LAPTOP-07,10.20.182.213,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:43
+1448,IT,user23,user23,LAPTOP-08,10.20.167.192,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:44
+1449,WORKGROUP,user24,user24,LAPTOP-09,10.20.177.82,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:44
+1450,ENG,user0,user0,LAPTOP-10,10.20.177.12,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:45
+1451,IT,user1,user1,LAPTOP-11,10.20.191.241,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:45
+1452,SALES,user2,user2,LAPTOP-12,10.20.190.173,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:46
+1453,ENG,user3,user3,LAPTOP-13,10.20.190.144,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:46
+1454,HR,user4,user4,LAPTOP-14,10.20.192.194,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:47
+1455,WORKGROUP,user5,user5,LAPTOP-15,10.20.170.177,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:47
+1456,IT,user6,user6,LAPTOP-16,10.20.169.237,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:48
+1457,ENG,user7,user7,LAPTOP-17,10.20.164.83,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 22:48
+1458,WORKGROUP,user8,user8,LAPTOP-18,10.20.193.197,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:49
+1459,IT,user9,user9,LAPTOP-19,10.20.167.143,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 22:49
+1460,ENG,user10,user10,LAPTOP-20,10.20.186.152,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:50
+1461,WORKGROUP,user11,user11,LAPTOP-21,10.20.171.105,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,01-08-2026 22:50
+1462,OPS,user12,user12,LAPTOP-22,10.20.163.236,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:51
+1463,IT,user13,user13,LAPTOP-23,10.20.173.81,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:51
+1464,WORKGROUP,user14,user14,LAPTOP-24,10.20.172.121,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 22:52
+1465,IT,user15,user15,LAPTOP-25,10.20.162.97,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 22:52
+1466,ENG,user16,user16,LAPTOP-26,10.20.163.249,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:53
+1467,IT,user17,user17,LAPTOP-27,10.20.170.136,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:53
+1468,HR,user18,user18,LAPTOP-28,10.20.165.198,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 22:54
+1469,FIN,user19,user19,LAPTOP-29,10.20.182.11,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 22:54
+1470,SALES,user20,user20,LAPTOP-30,10.20.173.85,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 22:55
+1471,ENG,user21,user21,LAPTOP-31,10.20.175.149,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:55
+1472,WORKGROUP,user22,user22,LAPTOP-32,10.20.182.59,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:56
+1473,HR,user23,user23,LAPTOP-33,10.20.171.63,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 22:56
+1474,IT,user24,user24,LAPTOP-34,10.20.180.191,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 22:57
+1475,WORKGROUP,user0,user0,LAPTOP-35,10.20.162.178,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:57
+1476,HR,user1,user1,LAPTOP-36,10.20.193.152,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:58
+1477,ENG,user2,user2,LAPTOP-37,10.20.179.147,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:58
+1478,OPS,user3,user3,LAPTOP-38,10.20.195.125,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:59
+1479,HR,user4,user4,LAPTOP-39,10.20.172.142,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 22:59
+1480,FIN,user5,user5,LAPTOP-00,10.20.168.164,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:00
+1481,WORKGROUP,user6,user6,LAPTOP-01,10.20.198.118,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:00
+1482,HR,user7,user7,LAPTOP-02,10.20.173.69,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:01
+1483,IT,user8,user8,LAPTOP-03,10.20.163.131,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:01
+1484,FIN,user9,user9,LAPTOP-04,10.20.173.134,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:02
+1485,SALES,user10,user10,LAPTOP-05,10.20.172.60,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:02
+1486,IT,user11,user11,LAPTOP-06,10.20.200.77,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:03
+1487,IT,user12,user12,LAPTOP-07,10.20.161.87,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:03
+1488,ENG,user13,user13,LAPTOP-08,10.20.197.199,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:04
+1489,ENG,user14,user14,LAPTOP-09,10.20.166.21,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:04
+1490,SALES,user15,user15,LAPTOP-10,10.20.169.140,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:05
+1491,OPS,user16,user16,LAPTOP-11,10.20.169.54,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:05
+1492,SALES,user17,user17,LAPTOP-12,10.20.163.59,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:06
+1493,IT,user18,user18,LAPTOP-13,10.20.163.28,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:06
+1494,OPS,user19,user19,LAPTOP-14,10.20.194.91,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:07
+1495,WORKGROUP,user20,user20,LAPTOP-15,10.20.181.212,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:07
+1496,FIN,user21,user21,LAPTOP-16,10.20.187.37,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:08
+1497,OPS,user22,user22,LAPTOP-17,10.20.180.13,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:08
+1498,FIN,user23,user23,LAPTOP-18,10.20.174.120,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:09
+1499,OPS,user24,user24,LAPTOP-19,10.20.191.241,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:09
+1500,ENG,user0,user0,LAPTOP-20,10.20.170.193,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 23:10
+1501,ENG,user1,user1,LAPTOP-21,10.20.199.113,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:10
+1502,IT,user2,user2,LAPTOP-22,10.20.172.239,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:11
+1503,FIN,user3,user3,LAPTOP-23,10.20.178.64,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:11
+1504,WORKGROUP,user4,user4,LAPTOP-24,10.20.176.221,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:12
+1505,FIN,user5,user5,LAPTOP-25,10.20.165.104,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:12
+1506,SALES,user6,user6,LAPTOP-26,10.20.172.229,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:13
+1507,WORKGROUP,user7,user7,LAPTOP-27,10.20.200.221,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:13
+1508,IT,user8,user8,LAPTOP-28,10.20.187.184,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:14
+1509,FIN,user9,user9,LAPTOP-29,10.20.178.91,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:14
+1510,ENG,user10,user10,LAPTOP-30,10.20.169.220,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:15
+1511,ENG,user11,user11,LAPTOP-31,10.20.178.118,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:15
+1512,FIN,user12,user12,LAPTOP-32,10.20.174.166,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:16
+1513,IT,user13,user13,LAPTOP-33,10.20.175.11,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:16
+1514,WORKGROUP,user14,user14,LAPTOP-34,10.20.160.166,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:17
+1515,FIN,user15,user15,LAPTOP-35,10.20.160.72,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:17
+1516,HR,user16,user16,LAPTOP-36,10.20.173.112,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:18
+1517,ENG,user17,user17,LAPTOP-37,10.20.175.17,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:18
+1518,SALES,user18,user18,LAPTOP-38,10.20.199.124,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:19
+1519,ENG,user19,user19,LAPTOP-39,10.20.184.181,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:19
+1520,ENG,user20,user20,LAPTOP-00,10.20.197.214,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:20
+1521,HR,user21,user21,LAPTOP-01,10.20.161.32,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:20
+1522,ENG,user22,user22,LAPTOP-02,10.20.181.201,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:21
+1523,ENG,user23,user23,LAPTOP-03,10.20.199.183,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:21
+1524,WORKGROUP,user24,user24,LAPTOP-04,10.20.167.148,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:22
+1525,WORKGROUP,user0,user0,LAPTOP-05,10.20.181.37,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:22
+1526,SALES,user1,user1,LAPTOP-06,10.20.197.203,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:23
+1527,SALES,user2,user2,LAPTOP-07,10.20.165.75,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:23
+1528,OPS,user3,user3,LAPTOP-08,10.20.168.14,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:24
+1529,SALES,user4,user4,LAPTOP-09,10.20.174.219,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:24
+1530,OPS,user5,user5,LAPTOP-10,10.20.195.147,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:25
+1531,HR,user6,user6,LAPTOP-11,10.20.188.175,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:25
+1532,FIN,user7,user7,LAPTOP-12,10.20.195.201,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:26
+1533,SALES,user8,user8,LAPTOP-13,10.20.172.137,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:26
+1534,FIN,user9,user9,LAPTOP-14,10.20.178.202,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:27
+1535,HR,user10,user10,LAPTOP-15,10.20.160.66,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:27
+1536,ENG,user11,user11,LAPTOP-16,10.20.185.212,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:28
+1537,WORKGROUP,user12,user12,LAPTOP-17,10.20.187.15,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:28
+1538,OPS,user13,user13,LAPTOP-18,10.20.188.157,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:29
+1539,SALES,user14,user14,LAPTOP-19,10.20.169.249,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:29
+1540,ENG,user15,user15,LAPTOP-20,10.20.174.202,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:30
+1541,SALES,user16,user16,LAPTOP-21,10.20.169.149,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:30
+1542,OPS,user17,user17,LAPTOP-22,10.20.194.62,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:31
+1543,ENG,user18,user18,LAPTOP-23,10.20.194.130,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:31
+1544,WORKGROUP,user19,user19,LAPTOP-24,10.20.173.20,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:32
+1545,WORKGROUP,user20,user20,LAPTOP-25,10.20.197.147,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:32
+1546,HR,user21,user21,LAPTOP-26,10.20.175.37,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:33
+1547,FIN,user22,user22,LAPTOP-27,10.20.175.10,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:33
+1548,SALES,user23,user23,LAPTOP-28,10.20.173.93,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:34
+1549,FIN,user24,user24,LAPTOP-29,10.20.165.150,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:34
+1550,ENG,user0,user0,LAPTOP-30,10.20.177.67,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:35
+1551,IT,user1,user1,LAPTOP-31,10.20.185.78,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:35
+1552,FIN,user2,user2,LAPTOP-32,10.20.169.136,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:36
+1553,OPS,user3,user3,LAPTOP-33,10.20.197.220,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:36
+1554,OPS,user4,user4,LAPTOP-34,10.20.189.197,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 23:37
+1555,WORKGROUP,user5,user5,LAPTOP-35,10.20.192.18,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:37
+1556,OPS,user6,user6,LAPTOP-36,10.20.195.77,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:38
+1557,FIN,user7,user7,LAPTOP-37,10.20.194.185,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:38
+1558,SALES,user8,user8,LAPTOP-38,10.20.186.224,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:39
+1559,WORKGROUP,user9,user9,LAPTOP-39,10.20.165.236,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:39
+1560,ENG,user10,user10,LAPTOP-00,10.20.181.208,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:40
+1561,HR,user11,user11,LAPTOP-01,10.20.167.246,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:40
+1562,ENG,user12,user12,LAPTOP-02,10.20.192.161,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:41
+1563,HR,user13,user13,LAPTOP-03,10.20.165.173,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:41
+1564,ENG,user14,user14,LAPTOP-04,10.20.184.64,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:42
+1565,IT,user15,user15,LAPTOP-05,10.20.195.45,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:42
+1566,OPS,user16,user16,LAPTOP-06,10.20.195.88,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:43
+1567,SALES,user17,user17,LAPTOP-07,10.20.186.203,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:43
+1568,FIN,user18,user18,LAPTOP-08,10.20.200.180,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:44
+1569,IT,user19,user19,LAPTOP-09,10.20.190.30,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:44
+1570,IT,user20,user20,LAPTOP-10,10.20.161.90,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 23:45
+1571,OPS,user21,user21,LAPTOP-11,10.20.163.49,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:45
+1572,HR,user22,user22,LAPTOP-12,10.20.181.86,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,01-08-2026 23:46
+1573,SALES,user23,user23,LAPTOP-13,10.20.170.103,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:46
+1574,IT,user24,user24,LAPTOP-14,10.20.168.99,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:47
+1575,OPS,user0,user0,LAPTOP-15,10.20.182.138,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,01-08-2026 23:47
+1576,FIN,user1,user1,LAPTOP-16,10.20.173.69,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:48
+1577,SALES,user2,user2,LAPTOP-17,10.20.184.18,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:48
+1578,HR,user3,user3,LAPTOP-18,10.20.184.70,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:49
+1579,WORKGROUP,user4,user4,LAPTOP-19,10.20.191.249,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:49
+1580,OPS,user5,user5,LAPTOP-20,10.20.178.77,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:50
+1581,ENG,user6,user6,LAPTOP-21,10.20.195.55,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:50
+1582,FIN,user7,user7,LAPTOP-22,10.20.191.192,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:51
+1583,ENG,user8,user8,LAPTOP-23,10.20.200.147,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:51
+1584,ENG,user9,user9,LAPTOP-24,10.20.185.64,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:52
+1585,WORKGROUP,user10,user10,LAPTOP-25,10.20.177.168,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:52
+1586,HR,user11,user11,LAPTOP-26,10.20.167.57,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:53
+1587,IT,user12,user12,LAPTOP-27,10.20.199.181,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:53
+1588,SALES,user13,user13,LAPTOP-28,10.20.185.163,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:54
+1589,HR,user14,user14,LAPTOP-29,10.20.178.170,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:54
+1590,OPS,user15,user15,LAPTOP-30,10.20.194.137,SnippingTool.exe,Caption: Snipping Tool>>>,01-08-2026 23:55
+1591,FIN,user16,user16,LAPTOP-31,10.20.189.205,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:55
+1592,IT,user17,user17,LAPTOP-32,10.20.184.186,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:56
+1593,HR,user18,user18,LAPTOP-33,10.20.190.96,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,01-08-2026 23:56
+1594,FIN,user19,user19,LAPTOP-34,10.20.185.247,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:57
+1595,IT,user20,user20,LAPTOP-35,10.20.180.164,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:57
+1596,IT,user21,user21,LAPTOP-36,10.20.163.227,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,01-08-2026 23:58
+1597,FIN,user22,user22,LAPTOP-37,10.20.198.127,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:58
+1598,WORKGROUP,user23,user23,LAPTOP-38,10.20.200.105,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,01-08-2026 23:59
+1599,OPS,user24,user24,LAPTOP-39,10.20.178.215,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,01-08-2026 23:59
+1600,IT,user0,user0,LAPTOP-00,10.20.196.140,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:00
+1601,ENG,user1,user1,LAPTOP-01,10.20.188.208,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:00
+1602,HR,user2,user2,LAPTOP-02,10.20.181.97,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 00:01
+1603,ENG,user3,user3,LAPTOP-03,10.20.186.188,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:01
+1604,FIN,user4,user4,LAPTOP-04,10.20.195.36,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:02
+1605,OPS,user5,user5,LAPTOP-05,10.20.195.92,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:02
+1606,IT,user6,user6,LAPTOP-06,10.20.191.237,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:03
+1607,WORKGROUP,user7,user7,LAPTOP-07,10.20.184.129,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:03
+1608,SALES,user8,user8,LAPTOP-08,10.20.171.228,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:04
+1609,ENG,user9,user9,LAPTOP-09,10.20.199.132,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:04
+1610,OPS,user10,user10,LAPTOP-10,10.20.167.217,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:05
+1611,HR,user11,user11,LAPTOP-11,10.20.162.216,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:05
+1612,IT,user12,user12,LAPTOP-12,10.20.195.111,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:06
+1613,OPS,user13,user13,LAPTOP-13,10.20.181.51,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:06
+1614,ENG,user14,user14,LAPTOP-14,10.20.160.138,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:07
+1615,IT,user15,user15,LAPTOP-15,10.20.179.162,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:07
+1616,HR,user16,user16,LAPTOP-16,10.20.165.53,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:08
+1617,IT,user17,user17,LAPTOP-17,10.20.182.39,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:08
+1618,IT,user18,user18,LAPTOP-18,10.20.193.42,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:09
+1619,OPS,user19,user19,LAPTOP-19,10.20.182.122,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:09
+1620,SALES,user20,user20,LAPTOP-20,10.20.188.174,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 00:10
+1621,HR,user21,user21,LAPTOP-21,10.20.178.199,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 00:10
+1622,OPS,user22,user22,LAPTOP-22,10.20.161.124,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:11
+1623,ENG,user23,user23,LAPTOP-23,10.20.180.245,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:11
+1624,OPS,user24,user24,LAPTOP-24,10.20.198.158,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:12
+1625,OPS,user0,user0,LAPTOP-25,10.20.173.78,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:12
+1626,FIN,user1,user1,LAPTOP-26,10.20.186.237,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:13
+1627,WORKGROUP,user2,user2,LAPTOP-27,10.20.179.228,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:13
+1628,WORKGROUP,user3,user3,LAPTOP-28,10.20.184.91,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,02-08-2026 00:14
+1629,FIN,user4,user4,LAPTOP-29,10.20.189.34,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:14
+1630,FIN,user5,user5,LAPTOP-30,10.20.161.170,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:15
+1631,IT,user6,user6,LAPTOP-31,10.20.182.103,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:15
+1632,FIN,user7,user7,LAPTOP-32,10.20.199.160,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:16
+1633,IT,user8,user8,LAPTOP-33,10.20.182.203,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:16
+1634,SALES,user9,user9,LAPTOP-34,10.20.187.186,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:17
+1635,WORKGROUP,user10,user10,LAPTOP-35,10.20.164.48,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:17
+1636,ENG,user11,user11,LAPTOP-36,10.20.177.249,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 00:18
+1637,SALES,user12,user12,LAPTOP-37,10.20.170.208,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:18
+1638,HR,user13,user13,LAPTOP-38,10.20.190.40,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:19
+1639,IT,user14,user14,LAPTOP-39,10.20.167.187,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:19
+1640,HR,user15,user15,LAPTOP-00,10.20.164.93,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:20
+1641,WORKGROUP,user16,user16,LAPTOP-01,10.20.198.210,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:20
+1642,OPS,user17,user17,LAPTOP-02,10.20.185.226,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:21
+1643,ENG,user18,user18,LAPTOP-03,10.20.167.53,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:21
+1644,OPS,user19,user19,LAPTOP-04,10.20.170.141,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:22
+1645,ENG,user20,user20,LAPTOP-05,10.20.186.224,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:22
+1646,WORKGROUP,user21,user21,LAPTOP-06,10.20.171.221,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 00:23
+1647,ENG,user22,user22,LAPTOP-07,10.20.197.141,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:23
+1648,SALES,user23,user23,LAPTOP-08,10.20.179.107,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:24
+1649,ENG,user24,user24,LAPTOP-09,10.20.173.171,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:24
+1650,SALES,user0,user0,LAPTOP-10,10.20.160.234,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:25
+1651,WORKGROUP,user1,user1,LAPTOP-11,10.20.183.22,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:25
+1652,FIN,user2,user2,LAPTOP-12,10.20.182.156,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:26
+1653,IT,user3,user3,LAPTOP-13,10.20.181.182,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 00:26
+1654,ENG,user4,user4,LAPTOP-14,10.20.166.192,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:27
+1655,IT,user5,user5,LAPTOP-15,10.20.188.15,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:27
+1656,FIN,user6,user6,LAPTOP-16,10.20.161.238,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:28
+1657,OPS,user7,user7,LAPTOP-17,10.20.199.204,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 00:28
+1658,WORKGROUP,user8,user8,LAPTOP-18,10.20.194.243,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:29
+1659,OPS,user9,user9,LAPTOP-19,10.20.181.65,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:29
+1660,ENG,user10,user10,LAPTOP-20,10.20.166.70,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:30
+1661,OPS,user11,user11,LAPTOP-21,10.20.198.51,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 00:30
+1662,SALES,user12,user12,LAPTOP-22,10.20.171.129,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 00:31
+1663,HR,user13,user13,LAPTOP-23,10.20.160.234,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 00:31
+1664,FIN,user14,user14,LAPTOP-24,10.20.190.46,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:32
+1665,IT,user15,user15,LAPTOP-25,10.20.173.139,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:32
+1666,HR,user16,user16,LAPTOP-26,10.20.160.44,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:33
+1667,FIN,user17,user17,LAPTOP-27,10.20.161.23,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:33
+1668,HR,user18,user18,LAPTOP-28,10.20.174.108,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:34
+1669,HR,user19,user19,LAPTOP-29,10.20.199.32,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 00:34
+1670,WORKGROUP,user20,user20,LAPTOP-30,10.20.183.241,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:35
+1671,FIN,user21,user21,LAPTOP-31,10.20.170.244,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:35
+1672,WORKGROUP,user22,user22,LAPTOP-32,10.20.176.65,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:36
+1673,HR,user23,user23,LAPTOP-33,10.20.175.175,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:36
+1674,IT,user24,user24,LAPTOP-34,10.20.194.25,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:37
+1675,OPS,user0,user0,LAPTOP-35,10.20.160.66,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:37
+1676,SALES,user1,user1,LAPTOP-36,10.20.182.38,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:38
+1677,HR,user2,user2,LAPTOP-37,10.20.187.46,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:38
+1678,WORKGROUP,user3,user3,LAPTOP-38,10.20.171.27,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:39
+1679,FIN,user4,user4,LAPTOP-39,10.20.175.146,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:39
+1680,ENG,user5,user5,LAPTOP-00,10.20.197.158,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 00:40
+1681,FIN,user6,user6,LAPTOP-01,10.20.173.207,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:40
+1682,IT,user7,user7,LAPTOP-02,10.20.190.200,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:41
+1683,FIN,user8,user8,LAPTOP-03,10.20.173.140,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:41
+1684,ENG,user9,user9,LAPTOP-04,10.20.162.90,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 00:42
+1685,WORKGROUP,user10,user10,LAPTOP-05,10.20.180.91,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:42
+1686,IT,user11,user11,LAPTOP-06,10.20.200.166,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:43
+1687,SALES,user12,user12,LAPTOP-07,10.20.195.186,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:43
+1688,FIN,user13,user13,LAPTOP-08,10.20.186.73,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:44
+1689,SALES,user14,user14,LAPTOP-09,10.20.162.227,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:44
+1690,OPS,user15,user15,LAPTOP-10,10.20.193.83,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 00:45
+1691,ENG,user16,user16,LAPTOP-11,10.20.200.179,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:45
+1692,FIN,user17,user17,LAPTOP-12,10.20.193.144,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:46
+1693,OPS,user18,user18,LAPTOP-13,10.20.194.210,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:46
+1694,SALES,user19,user19,LAPTOP-14,10.20.181.201,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:47
+1695,SALES,user20,user20,LAPTOP-15,10.20.193.124,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:47
+1696,HR,user21,user21,LAPTOP-16,10.20.164.201,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:48
+1697,SALES,user22,user22,LAPTOP-17,10.20.172.199,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:48
+1698,SALES,user23,user23,LAPTOP-18,10.20.165.53,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:49
+1699,ENG,user24,user24,LAPTOP-19,10.20.191.103,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:49
+1700,ENG,user0,user0,LAPTOP-20,10.20.160.135,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:50
+1701,SALES,user1,user1,LAPTOP-21,10.20.173.42,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:50
+1702,SALES,user2,user2,LAPTOP-22,10.20.164.224,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:51
+1703,ENG,user3,user3,LAPTOP-23,10.20.199.155,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:51
+1704,IT,user4,user4,LAPTOP-24,10.20.199.51,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:52
+1705,IT,user5,user5,LAPTOP-25,10.20.191.47,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:52
+1706,FIN,user6,user6,LAPTOP-26,10.20.188.240,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:53
+1707,SALES,user7,user7,LAPTOP-27,10.20.167.235,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:53
+1708,HR,user8,user8,LAPTOP-28,10.20.176.55,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:54
+1709,OPS,user9,user9,LAPTOP-29,10.20.173.245,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:54
+1710,IT,user10,user10,LAPTOP-30,10.20.184.100,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:55
+1711,HR,user11,user11,LAPTOP-31,10.20.166.192,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 00:55
+1712,IT,user12,user12,LAPTOP-32,10.20.193.173,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 00:56
+1713,IT,user13,user13,LAPTOP-33,10.20.176.139,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:56
+1714,FIN,user14,user14,LAPTOP-34,10.20.175.34,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:57
+1715,IT,user15,user15,LAPTOP-35,10.20.160.104,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:57
+1716,HR,user16,user16,LAPTOP-36,10.20.170.249,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,02-08-2026 00:58
+1717,FIN,user17,user17,LAPTOP-37,10.20.171.179,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 00:58
+1718,SALES,user18,user18,LAPTOP-38,10.20.196.191,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 00:59
+1719,IT,user19,user19,LAPTOP-39,10.20.184.113,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 00:59
+1720,WORKGROUP,user20,user20,LAPTOP-00,10.20.164.53,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:00
+1721,FIN,user21,user21,LAPTOP-01,10.20.198.139,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:00
+1722,HR,user22,user22,LAPTOP-02,10.20.185.106,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:01
+1723,SALES,user23,user23,LAPTOP-03,10.20.173.175,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 01:01
+1724,HR,user24,user24,LAPTOP-04,10.20.193.15,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:02
+1725,ENG,user0,user0,LAPTOP-05,10.20.194.194,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:02
+1726,IT,user1,user1,LAPTOP-06,10.20.185.204,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:03
+1727,FIN,user2,user2,LAPTOP-07,10.20.199.61,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 01:03
+1728,SALES,user3,user3,LAPTOP-08,10.20.167.26,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:04
+1729,IT,user4,user4,LAPTOP-09,10.20.192.105,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 01:04
+1730,ENG,user5,user5,LAPTOP-10,10.20.187.128,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:05
+1731,WORKGROUP,user6,user6,LAPTOP-11,10.20.165.143,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:05
+1732,IT,user7,user7,LAPTOP-12,10.20.160.194,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:06
+1733,WORKGROUP,user8,user8,LAPTOP-13,10.20.184.212,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:06
+1734,FIN,user9,user9,LAPTOP-14,10.20.168.59,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:07
+1735,WORKGROUP,user10,user10,LAPTOP-15,10.20.188.212,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 01:07
+1736,OPS,user11,user11,LAPTOP-16,10.20.195.46,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:08
+1737,ENG,user12,user12,LAPTOP-17,10.20.162.243,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:08
+1738,SALES,user13,user13,LAPTOP-18,10.20.191.43,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:09
+1739,ENG,user14,user14,LAPTOP-19,10.20.171.235,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:09
+1740,IT,user15,user15,LAPTOP-20,10.20.186.14,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:10
+1741,WORKGROUP,user16,user16,LAPTOP-21,10.20.187.119,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:10
+1742,SALES,user17,user17,LAPTOP-22,10.20.187.131,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:11
+1743,IT,user18,user18,LAPTOP-23,10.20.171.64,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:11
+1744,IT,user19,user19,LAPTOP-24,10.20.178.182,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:12
+1745,SALES,user20,user20,LAPTOP-25,10.20.169.215,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:12
+1746,HR,user21,user21,LAPTOP-26,10.20.183.111,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:13
+1747,SALES,user22,user22,LAPTOP-27,10.20.164.208,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 01:13
+1748,IT,user23,user23,LAPTOP-28,10.20.167.142,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:14
+1749,HR,user24,user24,LAPTOP-29,10.20.165.74,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:14
+1750,WORKGROUP,user0,user0,LAPTOP-30,10.20.197.115,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:15
+1751,SALES,user1,user1,LAPTOP-31,10.20.191.131,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:15
+1752,FIN,user2,user2,LAPTOP-32,10.20.183.95,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:16
+1753,FIN,user3,user3,LAPTOP-33,10.20.187.148,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:16
+1754,ENG,user4,user4,LAPTOP-34,10.20.170.61,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:17
+1755,HR,user5,user5,LAPTOP-35,10.20.178.233,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:17
+1756,FIN,user6,user6,LAPTOP-36,10.20.179.85,chrome.exe,Caption: Download | xSecuritas - Google Chrome>>> Download Product,02-08-2026 01:18
+1757,HR,user7,user7,LAPTOP-37,10.20.198.81,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:18
+1758,HR,user8,user8,LAPTOP-38,10.20.186.161,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:19
+1759,IT,user9,user9,LAPTOP-39,10.20.184.124,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:19
+1760,HR,user10,user10,LAPTOP-00,10.20.182.66,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:20
+1761,ENG,user11,user11,LAPTOP-01,10.20.187.57,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:20
+1762,WORKGROUP,user12,user12,LAPTOP-02,10.20.193.72,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:21
+1763,WORKGROUP,user13,user13,LAPTOP-03,10.20.184.188,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:21
+1764,OPS,user14,user14,LAPTOP-04,10.20.175.68,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,02-08-2026 01:22
+1765,WORKGROUP,user15,user15,LAPTOP-05,10.20.162.42,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:22
+1766,OPS,user16,user16,LAPTOP-06,10.20.182.174,chrome.exe,Caption: Products Archive - xSecuritas - Google Chrome>>> The Strongest Leader in Screen Watermark Solution,02-08-2026 01:23
+1767,OPS,user17,user17,LAPTOP-07,10.20.194.184,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:23
+1768,OPS,user18,user18,LAPTOP-08,10.20.184.93,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:24
+1769,HR,user19,user19,LAPTOP-09,10.20.164.102,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:24
+1770,ENG,user20,user20,LAPTOP-10,10.20.195.97,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 01:25
+1771,HR,user21,user21,LAPTOP-11,10.20.199.222,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:25
+1772,ENG,user22,user22,LAPTOP-12,10.20.186.171,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:26
+1773,ENG,user23,user23,LAPTOP-13,10.20.191.196,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:26
+1774,OPS,user24,user24,LAPTOP-14,10.20.162.167,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:27
+1775,WORKGROUP,user0,user0,LAPTOP-15,10.20.189.76,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:27
+1776,HR,user1,user1,LAPTOP-16,10.20.184.248,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:28
+1777,HR,user2,user2,LAPTOP-17,10.20.179.224,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:28
+1778,WORKGROUP,user3,user3,LAPTOP-18,10.20.169.91,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:29
+1779,IT,user4,user4,LAPTOP-19,10.20.189.98,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:29
+1780,FIN,user5,user5,LAPTOP-20,10.20.195.55,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:30
+1781,WORKGROUP,user6,user6,LAPTOP-21,10.20.199.201,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:30
+1782,ENG,user7,user7,LAPTOP-22,10.20.199.248,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:31
+1783,HR,user8,user8,LAPTOP-23,10.20.191.26,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:31
+1784,OPS,user9,user9,LAPTOP-24,10.20.182.65,chrome.exe,Caption: Screen Watermark Solution Enterprise for Data Protection | xSecuritas - Google Chrome>>>,02-08-2026 01:32
+1785,FIN,user10,user10,LAPTOP-25,10.20.165.170,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:32
+1786,OPS,user11,user11,LAPTOP-26,10.20.166.166,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:33
+1787,SALES,user12,user12,LAPTOP-27,10.20.168.203,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:33
+1788,SALES,user13,user13,LAPTOP-28,10.20.181.54,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:34
+1789,IT,user14,user14,LAPTOP-29,10.20.199.211,chrome.exe,Caption: AI use-cases integration - Google Chrome>>> Correct solution,02-08-2026 01:34
+1790,HR,user15,user15,LAPTOP-30,10.20.189.46,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 01:35
+1791,SALES,user16,user16,LAPTOP-31,10.20.192.101,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:35
+1792,FIN,user17,user17,LAPTOP-32,10.20.176.103,EXCEL.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:36
+1793,FIN,user18,user18,LAPTOP-33,10.20.178.120,chrome.exe,Caption: xSecuritas - Google Chrome>>> Policy Server,02-08-2026 01:36
+1794,ENG,user19,user19,LAPTOP-34,10.20.172.161,WINWORD.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:37
+1795,OPS,user20,user20,LAPTOP-35,10.20.192.199,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:37
+1796,OPS,user21,user21,LAPTOP-36,10.20.189.60,SnippingTool.exe,Caption: Snipping Tool>>>,02-08-2026 01:38
+1797,SALES,user22,user22,LAPTOP-37,10.20.196.18,OUTLOOK.EXE,Caption: Project_Documentation.docx - Word>>> Internal documentation,02-08-2026 01:38
+1798,ENG,user23,user23,LAPTOP-38,10.20.161.243,msedge.exe,Caption: Policy Server and reports - Microsoft Edge>>>,02-08-2026 01:39
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
